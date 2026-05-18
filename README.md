@@ -323,11 +323,3 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-<div align="center">
-
-Built as a portfolio project for **Data Support / Operations Analyst** roles.
-Demonstrates Python data engineering, SQL analytics, and full-stack web development.
-
-⭐ Star this repo if you found it useful!
-
-</div>
