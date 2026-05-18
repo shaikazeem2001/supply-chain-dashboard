@@ -1,0 +1,26 @@
+region,sku_category,fill_rate_pct,order_count
+Central,Electronics,82.83,42
+Central,Industrial,96.93,37
+Central,Apparel,97.52,28
+Central,Healthcare,98.28,26
+Central,Food & Beverage,98.87,47
+East,Electronics,84.91,40
+East,Industrial,96.95,38
+East,Healthcare,97.56,31
+East,Apparel,97.58,32
+East,Food & Beverage,98.98,41
+North,Electronics,83.13,50
+North,Industrial,97.21,37
+North,Apparel,97.89,44
+North,Healthcare,98.03,38
+North,Food & Beverage,98.85,49
+South,Electronics,84.1,48
+South,Industrial,96.94,39
+South,Apparel,97.84,36
+South,Healthcare,97.95,37
+South,Food & Beverage,98.74,47
+West,Electronics,83.44,55
+West,Industrial,96.72,37
+West,Apparel,97.69,41
+West,Healthcare,97.84,40
+West,Food & Beverage,98.39,40

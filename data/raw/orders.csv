@@ -1,0 +1,1001 @@
+order_id,order_date,ship_date,due_date,carrier,region,dock_bay,units_ordered,units_shipped,delivery_status,dwell_time_hrs,order_accuracy,sku_category
+ORD-00001,2025-09-01,2025-09-05,2025-09-06,BlueLine Logistics,South,3,356,306,Partial,3.01,True,Electronics
+ORD-00002,2025-06-01,2025-06-04,2025-06-04,BlueLine Logistics,South,1,111,109,On Time,5.33,True,Healthcare
+ORD-00003,2025-08-26,2025-08-28,2025-08-29,BlueLine Logistics,West,6,89,86,On Time,2.87,True,Industrial
+ORD-00004,2025-05-12,2025-05-15,2025-05-17,PrimeDock LLC,East,1,284,284,On Time,4.27,True,Food & Beverage
+ORD-00005,2025-04-21,2025-04-25,2025-04-28,Carrier C Express,Central,4,33,27,Partial,3.96,False,Electronics
+ORD-00006,2025-11-28,2025-11-29,2025-12-01,NorthStar Shipping,East,8,93,89,On Time,2.55,True,Industrial
+ORD-00007,2025-10-22,2025-10-23,2025-10-25,PrimeDock LLC,South,4,246,241,On Time,0.52,True,Apparel
+ORD-00008,2025-11-25,2025-11-27,2025-11-28,BlueLine Logistics,North,6,147,142,On Time,2.41,True,Food & Beverage
+ORD-00009,2025-07-29,2025-07-31,2025-08-04,BlueLine Logistics,East,3,391,379,On Time,3.64,True,Apparel
+ORD-00010,2025-06-19,2025-06-19,2025-06-25,Carrier C Express,South,3,262,254,On Time,1.22,True,Healthcare
+ORD-00011,2025-02-06,2025-02-15,2025-02-12,PrimeDock LLC,North,7,315,315,Late,5.99,False,Food & Beverage
+ORD-00012,2025-11-01,2025-11-04,2025-11-04,PrimeDock LLC,East,6,160,134,Partial,1.21,True,Electronics
+ORD-00013,2025-10-24,2025-10-28,2025-10-29,PrimeDock LLC,South,2,440,424,On Time,3.36,True,Industrial
+ORD-00014,2025-05-06,2025-05-11,2025-05-13,PrimeDock LLC,North,6,19,18,Partial,3.73,True,Food & Beverage
+ORD-00015,2025-11-10,2025-11-10,2025-11-14,FastFreight Co,South,2,384,313,Partial,2.79,False,Electronics
+ORD-00016,2025-07-05,2025-07-13,2025-07-09,NorthStar Shipping,Central,3,280,269,Late,5.79,False,Industrial
+ORD-00017,2025-12-25,2025-12-25,2025-12-29,Carrier C Express,West,6,470,465,On Time,1.72,True,Food & Beverage
+ORD-00018,2025-01-01,2025-01-01,2025-01-08,PrimeDock LLC,South,4,46,40,Partial,1.49,True,Electronics
+ORD-00019,2025-12-28,2026-01-01,2026-01-02,FastFreight Co,Central,4,352,342,On Time,0.5,True,Industrial
+ORD-00020,2025-12-19,2025-12-25,2025-12-26,NorthStar Shipping,South,8,107,104,On Time,3.48,True,Food & Beverage
+ORD-00021,2025-06-28,2025-07-03,2025-07-01,FastFreight Co,North,7,419,409,Late,6.71,True,Industrial
+ORD-00022,2025-07-05,2025-07-15,2025-07-11,BlueLine Logistics,East,8,457,447,Late,2.78,True,Apparel
+ORD-00023,2025-11-04,2025-11-07,2025-11-07,PrimeDock LLC,North,2,95,91,On Time,2.19,True,Apparel
+ORD-00024,2025-06-02,2025-06-05,2025-06-06,NorthStar Shipping,North,7,484,467,On Time,8.3,True,Industrial
+ORD-00025,2025-09-24,2025-10-02,2025-10-01,NorthStar Shipping,South,4,121,117,Late,0.73,True,Industrial
+ORD-00026,2025-01-19,2025-01-20,2025-01-25,PrimeDock LLC,Central,3,270,230,Partial,2.66,True,Electronics
+ORD-00027,2025-01-28,2025-01-28,2025-02-01,NorthStar Shipping,North,4,314,305,On Time,4.06,True,Healthcare
+ORD-00028,2025-08-17,2025-08-22,2025-08-22,Carrier C Express,South,6,145,143,On Time,4.5,True,Apparel
+ORD-00029,2025-06-30,2025-07-02,2025-07-03,FastFreight Co,West,2,285,229,Partial,2.77,True,Electronics
+ORD-00030,2025-05-03,2025-05-05,2025-05-07,Carrier C Express,East,3,436,433,On Time,4.57,True,Food & Beverage
+ORD-00031,2025-12-21,2025-12-31,2025-12-28,FastFreight Co,Central,5,490,402,Partial,2.94,True,Electronics
+ORD-00032,2025-02-18,2025-02-20,2025-02-22,Carrier C Express,East,4,114,109,On Time,1.53,True,Industrial
+ORD-00033,2025-04-30,2025-05-01,2025-05-03,FastFreight Co,West,5,11,9,Partial,5.1,True,Electronics
+ORD-00034,2025-04-24,2025-05-02,2025-04-30,PrimeDock LLC,West,1,48,40,Partial,4.6,True,Electronics
+ORD-00035,2025-11-19,2025-11-19,2025-11-26,BlueLine Logistics,West,3,167,142,Partial,2.3,False,Electronics
+ORD-00036,2025-03-08,2025-03-09,2025-03-11,Carrier C Express,Central,7,393,386,On Time,9.17,True,Healthcare
+ORD-00037,2025-12-26,2026-01-01,2025-12-30,NorthStar Shipping,North,3,410,397,Late,5.39,True,Industrial
+ORD-00038,2025-10-04,2025-10-13,2025-10-10,FastFreight Co,West,4,428,408,Late,4.35,True,Apparel
+ORD-00039,2025-10-08,2025-10-15,2025-10-12,FastFreight Co,South,7,152,147,Late,5.86,True,Industrial
+ORD-00040,2025-07-22,2025-08-01,2025-07-29,Carrier C Express,North,2,101,98,Late,0.5,True,Industrial
+ORD-00041,2025-08-12,2025-08-14,2025-08-17,NorthStar Shipping,Central,2,470,464,On Time,3.7,True,Food & Beverage
+ORD-00042,2025-06-17,2025-06-22,2025-06-24,BlueLine Logistics,East,7,495,445,Partial,5.47,True,Electronics
+ORD-00043,2025-09-04,2025-09-08,2025-09-09,PrimeDock LLC,East,7,216,207,On Time,5.5,True,Industrial
+ORD-00044,2025-06-13,2025-06-20,2025-06-17,PrimeDock LLC,Central,5,290,289,Late,3.66,True,Food & Beverage
+ORD-00045,2025-06-19,2025-06-26,2025-06-26,Carrier C Express,West,8,355,349,On Time,3.92,True,Food & Beverage
+ORD-00046,2025-12-24,2025-12-30,2025-12-28,FastFreight Co,East,6,429,362,Partial,4.56,True,Electronics
+ORD-00047,2025-03-07,2025-03-12,2025-03-11,FastFreight Co,North,4,322,316,Late,2.74,True,Food & Beverage
+ORD-00048,2025-11-19,2025-11-19,2025-11-23,NorthStar Shipping,West,7,85,82,On Time,3.77,True,Apparel
+ORD-00049,2025-11-29,2025-11-30,2025-12-02,NorthStar Shipping,South,3,247,242,On Time,3.57,True,Healthcare
+ORD-00050,2025-02-05,2025-02-15,2025-02-11,PrimeDock LLC,Central,6,323,319,Late,2.87,True,Food & Beverage
+ORD-00051,2025-08-29,2025-09-02,2025-09-02,NorthStar Shipping,West,5,440,424,On Time,2.61,True,Apparel
+ORD-00052,2025-04-15,2025-04-19,2025-04-18,Carrier C Express,South,5,173,167,Late,2.08,True,Industrial
+ORD-00053,2025-03-23,2025-03-26,2025-03-27,BlueLine Logistics,North,7,179,176,On Time,7.13,True,Food & Beverage
+ORD-00054,2025-11-13,2025-11-23,2025-11-20,FastFreight Co,Central,7,13,13,Late,6.71,True,Food & Beverage
+ORD-00055,2025-11-27,2025-11-30,2025-12-03,PrimeDock LLC,Central,4,122,121,On Time,3.1,True,Food & Beverage
+ORD-00056,2025-05-22,2025-05-25,2025-05-28,BlueLine Logistics,West,3,283,271,On Time,3.16,True,Healthcare
+ORD-00057,2025-09-03,2025-09-04,2025-09-09,BlueLine Logistics,West,3,143,120,Partial,6.65,True,Electronics
+ORD-00058,2025-05-29,2025-06-02,2025-06-04,Carrier C Express,West,5,250,208,Partial,3.62,True,Electronics
+ORD-00059,2025-12-08,2025-12-09,2025-12-11,FastFreight Co,North,4,439,430,On Time,1.56,True,Apparel
+ORD-00060,2025-07-04,2025-07-05,2025-07-11,BlueLine Logistics,West,5,95,93,On Time,4.25,True,Industrial
+ORD-00061,2025-03-10,2025-03-17,2025-03-13,PrimeDock LLC,North,5,356,351,Late,1.93,True,Healthcare
+ORD-00062,2025-10-03,2025-10-03,2025-10-10,BlueLine Logistics,North,5,422,419,On Time,1.24,True,Healthcare
+ORD-00063,2025-06-12,2025-06-15,2025-06-15,PrimeDock LLC,East,1,431,429,On Time,6.27,True,Food & Beverage
+ORD-00064,2025-09-27,2025-10-03,2025-10-03,BlueLine Logistics,West,3,343,332,On Time,2.41,True,Healthcare
+ORD-00065,2025-10-15,2025-10-24,2025-10-21,PrimeDock LLC,East,6,435,426,Late,2.5,True,Apparel
+ORD-00066,2025-04-15,2025-04-24,2025-04-22,PrimeDock LLC,West,6,263,204,Partial,3.3,True,Electronics
+ORD-00067,2025-05-09,2025-05-10,2025-05-14,Carrier C Express,Central,5,15,14,Partial,3.86,True,Healthcare
+ORD-00068,2025-10-16,2025-10-20,2025-10-23,BlueLine Logistics,West,8,415,407,On Time,5.37,True,Food & Beverage
+ORD-00069,2025-09-10,2025-09-15,2025-09-17,Carrier C Express,West,6,391,384,On Time,2.75,True,Food & Beverage
+ORD-00070,2025-04-09,2025-04-10,2025-04-13,FastFreight Co,South,6,390,340,Partial,1.48,True,Electronics
+ORD-00071,2025-10-09,2025-10-12,2025-10-16,PrimeDock LLC,Central,5,436,370,Partial,5.03,True,Electronics
+ORD-00072,2025-04-23,2025-04-25,2025-04-30,BlueLine Logistics,East,1,293,227,Partial,3.46,True,Electronics
+ORD-00073,2025-10-04,2025-10-04,2025-10-07,PrimeDock LLC,East,8,235,233,On Time,4.29,True,Food & Beverage
+ORD-00074,2025-11-04,2025-11-05,2025-11-07,NorthStar Shipping,West,2,332,321,On Time,1.35,True,Healthcare
+ORD-00075,2025-08-10,2025-08-11,2025-08-13,BlueLine Logistics,North,7,315,310,On Time,6.93,True,Healthcare
+ORD-00076,2025-05-30,2025-06-03,2025-06-05,Carrier C Express,Central,7,301,292,On Time,7.02,True,Industrial
+ORD-00077,2025-02-25,2025-02-25,2025-03-01,BlueLine Logistics,East,2,132,128,On Time,3.53,True,Apparel
+ORD-00078,2025-06-23,2025-06-30,2025-06-30,NorthStar Shipping,East,1,157,154,On Time,2.2,True,Apparel
+ORD-00079,2025-04-09,2025-04-13,2025-04-16,BlueLine Logistics,West,2,125,124,On Time,3.86,True,Healthcare
+ORD-00080,2025-01-06,2025-01-08,2025-01-11,PrimeDock LLC,Central,5,73,71,On Time,4.12,True,Food & Beverage
+ORD-00081,2025-12-17,2025-12-27,2025-12-24,NorthStar Shipping,West,2,30,29,Late,4.3,True,Healthcare
+ORD-00082,2025-01-08,2025-01-10,2025-01-15,PrimeDock LLC,North,5,30,29,On Time,2.05,True,Healthcare
+ORD-00083,2025-09-30,2025-10-03,2025-10-05,BlueLine Logistics,Central,7,56,55,On Time,7.14,True,Food & Beverage
+ORD-00084,2025-09-28,2025-10-03,2025-10-02,Carrier C Express,West,8,349,341,Late,5.86,True,Industrial
+ORD-00085,2025-05-11,2025-05-12,2025-05-14,NorthStar Shipping,Central,1,246,240,On Time,2.14,True,Healthcare
+ORD-00086,2025-09-16,2025-09-26,2025-09-22,FastFreight Co,South,5,77,74,Late,2.06,True,Healthcare
+ORD-00087,2025-07-01,2025-07-02,2025-07-08,BlueLine Logistics,South,5,17,16,Partial,3.68,True,Healthcare
+ORD-00088,2025-11-04,2025-11-07,2025-11-10,FastFreight Co,South,8,270,262,On Time,4.36,True,Industrial
+ORD-00089,2025-12-08,2025-12-13,2025-12-14,PrimeDock LLC,South,7,481,471,On Time,9.02,True,Apparel
+ORD-00090,2025-11-09,2025-11-15,2025-11-15,Carrier C Express,Central,5,154,127,Partial,7.01,True,Electronics
+ORD-00091,2025-12-16,2025-12-20,2025-12-20,NorthStar Shipping,Central,8,180,175,On Time,2.0,True,Industrial
+ORD-00092,2025-12-28,2025-12-28,2026-01-01,BlueLine Logistics,Central,7,448,434,On Time,7.27,True,Apparel
+ORD-00093,2025-07-30,2025-08-03,2025-08-05,NorthStar Shipping,South,8,74,61,Partial,4.2,True,Electronics
+ORD-00094,2025-02-28,2025-03-06,2025-03-06,FastFreight Co,Central,8,379,325,Partial,3.1,True,Electronics
+ORD-00095,2025-02-16,2025-02-21,2025-02-21,Carrier C Express,Central,7,446,359,Partial,3.67,True,Electronics
+ORD-00096,2025-05-11,2025-05-13,2025-05-17,PrimeDock LLC,North,2,333,324,On Time,4.4,False,Apparel
+ORD-00097,2025-10-14,2025-10-16,2025-10-17,FastFreight Co,West,3,472,458,On Time,1.46,True,Industrial
+ORD-00098,2025-04-12,2025-04-13,2025-04-18,BlueLine Logistics,South,7,359,352,On Time,7.09,True,Healthcare
+ORD-00099,2025-08-13,2025-08-20,2025-08-20,BlueLine Logistics,West,3,246,238,On Time,3.42,True,Apparel
+ORD-00100,2025-01-26,2025-02-04,2025-02-01,Carrier C Express,Central,3,236,198,Partial,1.6,True,Electronics
+ORD-00101,2025-06-09,2025-06-13,2025-06-15,Carrier C Express,South,7,64,63,On Time,7.41,True,Food & Beverage
+ORD-00102,2025-04-23,2025-04-29,2025-04-28,FastFreight Co,West,5,299,264,Partial,4.68,False,Electronics
+ORD-00103,2025-10-27,2025-10-29,2025-11-01,BlueLine Logistics,Central,6,335,323,On Time,1.89,True,Apparel
+ORD-00104,2025-10-22,2025-10-23,2025-10-26,FastFreight Co,North,5,27,26,On Time,3.92,True,Food & Beverage
+ORD-00105,2025-04-24,2025-05-03,2025-04-30,BlueLine Logistics,South,3,458,451,Late,8.59,True,Healthcare
+ORD-00106,2025-04-27,2025-04-28,2025-05-03,Carrier C Express,East,2,48,47,On Time,4.79,True,Food & Beverage
+ORD-00107,2025-10-13,2025-10-20,2025-10-20,Carrier C Express,North,7,145,127,Partial,7.57,True,Electronics
+ORD-00108,2025-10-09,2025-10-14,2025-10-16,NorthStar Shipping,East,2,251,245,On Time,4.26,True,Apparel
+ORD-00109,2025-03-03,2025-03-12,2025-03-09,Carrier C Express,West,2,33,32,Late,2.87,False,Apparel
+ORD-00110,2025-02-08,2025-02-19,2025-02-15,BlueLine Logistics,West,8,353,340,Late,3.31,True,Industrial
+ORD-00111,2025-10-29,2025-10-30,2025-11-04,FastFreight Co,West,7,26,25,On Time,3.04,True,Industrial
+ORD-00112,2025-12-28,2025-12-28,2026-01-02,FastFreight Co,East,6,213,184,Partial,0.94,False,Electronics
+ORD-00113,2025-11-03,2025-11-09,2025-11-07,PrimeDock LLC,North,1,134,129,Late,4.72,True,Industrial
+ORD-00114,2025-10-07,2025-10-15,2025-10-14,BlueLine Logistics,South,6,413,405,Late,1.69,True,Apparel
+ORD-00115,2025-12-05,2025-12-08,2025-12-12,Carrier C Express,South,2,77,62,Partial,4.15,True,Electronics
+ORD-00116,2025-01-09,2025-01-11,2025-01-12,BlueLine Logistics,West,2,253,205,Partial,3.5,True,Electronics
+ORD-00117,2025-02-17,2025-02-22,2025-02-21,PrimeDock LLC,North,5,339,335,Late,2.29,False,Food & Beverage
+ORD-00118,2025-11-14,2025-11-14,2025-11-17,NorthStar Shipping,West,2,174,161,Partial,4.09,True,Electronics
+ORD-00119,2025-09-19,2025-09-27,2025-09-26,Carrier C Express,West,5,268,259,Late,3.46,True,Food & Beverage
+ORD-00120,2025-02-21,2025-02-28,2025-02-28,BlueLine Logistics,West,8,221,215,On Time,4.39,True,Apparel
+ORD-00121,2025-10-11,2025-10-18,2025-10-17,Carrier C Express,East,6,361,350,Late,3.04,True,Apparel
+ORD-00122,2025-02-14,2025-02-16,2025-02-17,Carrier C Express,South,1,499,491,On Time,4.41,True,Healthcare
+ORD-00123,2025-06-28,2025-06-29,2025-07-04,FastFreight Co,East,5,63,60,On Time,2.73,True,Industrial
+ORD-00124,2025-07-28,2025-07-29,2025-07-31,Carrier C Express,Central,6,400,328,Partial,2.29,True,Electronics
+ORD-00125,2025-11-25,2025-11-29,2025-12-02,PrimeDock LLC,Central,1,485,483,On Time,3.77,True,Healthcare
+ORD-00126,2025-04-25,2025-04-30,2025-04-30,Carrier C Express,East,1,455,440,On Time,4.49,True,Apparel
+ORD-00127,2025-02-21,2025-02-22,2025-02-24,FastFreight Co,Central,4,224,224,On Time,4.65,True,Food & Beverage
+ORD-00128,2025-10-25,2025-10-25,2025-11-01,PrimeDock LLC,North,1,90,86,On Time,2.52,True,Apparel
+ORD-00129,2025-04-22,2025-04-26,2025-04-28,NorthStar Shipping,Central,8,149,149,On Time,2.21,True,Food & Beverage
+ORD-00130,2025-06-10,2025-06-10,2025-06-17,NorthStar Shipping,Central,5,122,104,Partial,4.28,True,Electronics
+ORD-00131,2025-04-07,2025-04-10,2025-04-11,Carrier C Express,East,6,13,10,Partial,3.12,True,Electronics
+ORD-00132,2025-05-23,2025-05-28,2025-05-27,PrimeDock LLC,Central,6,213,151,Partial,1.77,True,Electronics
+ORD-00133,2025-06-03,2025-06-03,2025-06-08,PrimeDock LLC,West,7,158,156,On Time,4.15,True,Food & Beverage
+ORD-00134,2025-03-31,2025-04-06,2025-04-07,NorthStar Shipping,East,2,442,442,On Time,1.2,True,Food & Beverage
+ORD-00135,2025-07-13,2025-07-13,2025-07-18,Carrier C Express,South,6,49,47,On Time,3.38,True,Apparel
+ORD-00136,2025-03-25,2025-03-26,2025-03-30,Carrier C Express,South,4,84,75,Partial,1.19,True,Electronics
+ORD-00137,2025-10-21,2025-10-23,2025-10-24,BlueLine Logistics,West,8,399,395,On Time,3.21,True,Healthcare
+ORD-00138,2025-09-05,2025-09-05,2025-09-11,FastFreight Co,West,8,417,400,On Time,3.85,True,Industrial
+ORD-00139,2025-01-15,2025-01-21,2025-01-21,FastFreight Co,North,6,49,47,On Time,2.36,True,Industrial
+ORD-00140,2025-08-13,2025-08-21,2025-08-19,PrimeDock LLC,Central,1,475,470,Late,2.66,True,Food & Beverage
+ORD-00141,2025-07-05,2025-07-05,2025-07-08,NorthStar Shipping,North,6,268,226,Partial,4.13,True,Electronics
+ORD-00142,2025-06-15,2025-06-26,2025-06-22,PrimeDock LLC,Central,3,200,197,Late,1.47,True,Industrial
+ORD-00143,2025-05-20,2025-05-22,2025-05-23,Carrier C Express,North,6,295,272,Partial,0.5,True,Electronics
+ORD-00144,2025-11-30,2025-12-05,2025-12-07,BlueLine Logistics,East,2,349,341,On Time,4.02,True,Healthcare
+ORD-00145,2025-09-22,2025-09-28,2025-09-28,BlueLine Logistics,Central,2,296,287,On Time,2.33,True,Industrial
+ORD-00146,2025-02-23,2025-02-26,2025-03-02,FastFreight Co,West,6,195,162,Partial,2.51,True,Electronics
+ORD-00147,2025-10-07,2025-10-11,2025-10-11,BlueLine Logistics,South,2,442,426,On Time,4.39,True,Industrial
+ORD-00148,2025-11-29,2025-12-01,2025-12-06,FastFreight Co,East,3,202,198,On Time,2.23,True,Healthcare
+ORD-00149,2025-10-26,2025-10-29,2025-10-30,NorthStar Shipping,North,7,356,348,On Time,6.95,True,Industrial
+ORD-00150,2025-10-26,2025-11-01,2025-11-01,BlueLine Logistics,Central,4,424,414,On Time,4.08,True,Industrial
+ORD-00151,2025-09-19,2025-09-20,2025-09-25,NorthStar Shipping,East,7,280,272,On Time,5.39,True,Healthcare
+ORD-00152,2025-11-05,2025-11-09,2025-11-10,FastFreight Co,West,6,488,481,On Time,4.05,True,Healthcare
+ORD-00153,2025-04-25,2025-05-01,2025-04-29,Carrier C Express,West,3,56,55,Late,3.36,True,Food & Beverage
+ORD-00154,2025-11-30,2025-11-30,2025-12-03,NorthStar Shipping,North,7,201,199,On Time,5.34,True,Healthcare
+ORD-00155,2025-01-30,2025-02-06,2025-02-02,Carrier C Express,South,3,156,134,Partial,2.92,True,Electronics
+ORD-00156,2025-02-23,2025-03-01,2025-03-01,NorthStar Shipping,Central,1,19,15,Partial,4.74,True,Electronics
+ORD-00157,2025-12-20,2025-12-23,2025-12-27,NorthStar Shipping,North,5,164,162,On Time,4.34,True,Apparel
+ORD-00158,2025-10-15,2025-10-16,2025-10-18,FastFreight Co,West,1,304,301,On Time,3.23,True,Healthcare
+ORD-00159,2025-01-12,2025-01-17,2025-01-16,PrimeDock LLC,West,3,278,241,Partial,2.77,False,Electronics
+ORD-00160,2025-08-26,2025-08-31,2025-09-02,PrimeDock LLC,North,7,32,31,On Time,6.17,True,Food & Beverage
+ORD-00161,2025-01-26,2025-01-27,2025-01-29,Carrier C Express,South,2,386,378,On Time,4.03,True,Healthcare
+ORD-00162,2025-08-27,2025-08-30,2025-08-31,NorthStar Shipping,West,3,42,40,On Time,6.13,True,Apparel
+ORD-00163,2025-03-26,2025-04-03,2025-03-30,FastFreight Co,East,5,213,206,Late,1.5,True,Healthcare
+ORD-00164,2025-10-07,2025-10-10,2025-10-12,Carrier C Express,North,6,73,71,On Time,4.31,True,Industrial
+ORD-00165,2025-10-29,2025-11-07,2025-11-04,Carrier C Express,South,8,198,197,Late,4.08,True,Food & Beverage
+ORD-00166,2025-10-03,2025-10-08,2025-10-09,PrimeDock LLC,South,5,62,60,On Time,1.94,True,Industrial
+ORD-00167,2025-06-23,2025-06-25,2025-06-29,BlueLine Logistics,West,6,31,30,On Time,2.25,True,Food & Beverage
+ORD-00168,2025-06-21,2025-06-22,2025-06-24,FastFreight Co,West,6,420,415,On Time,2.99,True,Healthcare
+ORD-00169,2025-02-20,2025-02-22,2025-02-26,FastFreight Co,South,2,408,396,On Time,2.75,True,Apparel
+ORD-00170,2025-08-20,2025-08-21,2025-08-24,NorthStar Shipping,East,6,400,397,On Time,2.41,True,Food & Beverage
+ORD-00171,2025-06-21,2025-06-25,2025-06-26,BlueLine Logistics,North,1,265,257,On Time,3.54,True,Apparel
+ORD-00172,2025-10-23,2025-10-29,2025-10-29,BlueLine Logistics,Central,5,112,111,On Time,2.49,True,Food & Beverage
+ORD-00173,2025-03-23,2025-03-25,2025-03-29,FastFreight Co,East,6,291,238,Partial,3.52,True,Electronics
+ORD-00174,2025-10-30,2025-10-31,2025-11-03,Carrier C Express,Central,4,112,87,Partial,1.23,True,Electronics
+ORD-00175,2025-01-18,2025-01-22,2025-01-25,Carrier C Express,West,3,462,449,On Time,2.9,True,Healthcare
+ORD-00176,2025-10-16,2025-10-23,2025-10-23,NorthStar Shipping,West,2,172,169,On Time,5.27,True,Apparel
+ORD-00177,2025-07-05,2025-07-13,2025-07-12,PrimeDock LLC,South,3,267,266,Late,2.98,True,Food & Beverage
+ORD-00178,2025-07-10,2025-07-17,2025-07-14,BlueLine Logistics,East,4,495,480,Late,1.8,True,Industrial
+ORD-00179,2025-04-21,2025-04-23,2025-04-28,Carrier C Express,South,5,283,277,On Time,2.8,True,Healthcare
+ORD-00180,2025-08-06,2025-08-10,2025-08-13,PrimeDock LLC,East,1,51,43,Partial,2.04,True,Electronics
+ORD-00181,2025-10-14,2025-10-20,2025-10-21,FastFreight Co,West,5,257,250,On Time,5.35,True,Industrial
+ORD-00182,2025-01-02,2025-01-03,2025-01-06,NorthStar Shipping,West,8,114,112,On Time,3.76,True,Food & Beverage
+ORD-00183,2025-10-24,2025-10-25,2025-10-29,NorthStar Shipping,South,6,297,293,On Time,2.64,True,Healthcare
+ORD-00184,2025-04-08,2025-04-09,2025-04-12,FastFreight Co,North,5,452,448,On Time,3.22,True,Food & Beverage
+ORD-00185,2025-12-27,2026-01-05,2026-01-01,PrimeDock LLC,East,4,265,259,Late,2.12,True,Apparel
+ORD-00186,2025-04-01,2025-04-01,2025-04-04,NorthStar Shipping,Central,8,120,117,On Time,3.9,True,Apparel
+ORD-00187,2025-07-29,2025-07-31,2025-08-04,Carrier C Express,Central,1,230,206,Partial,4.54,True,Electronics
+ORD-00188,2025-10-12,2025-10-15,2025-10-15,NorthStar Shipping,North,4,293,290,On Time,2.13,True,Industrial
+ORD-00189,2025-10-09,2025-10-14,2025-10-16,PrimeDock LLC,North,3,211,184,Partial,3.46,True,Electronics
+ORD-00190,2025-05-05,2025-05-06,2025-05-09,PrimeDock LLC,Central,7,30,30,On Time,4.95,True,Healthcare
+ORD-00191,2025-11-17,2025-11-18,2025-11-23,BlueLine Logistics,Central,3,486,467,On Time,2.36,True,Industrial
+ORD-00192,2025-08-27,2025-08-27,2025-09-01,PrimeDock LLC,East,8,163,156,On Time,2.46,True,Healthcare
+ORD-00193,2025-09-14,2025-09-23,2025-09-21,Carrier C Express,North,8,345,332,Late,3.41,True,Industrial
+ORD-00194,2025-08-06,2025-08-07,2025-08-13,PrimeDock LLC,West,3,26,25,On Time,5.83,True,Apparel
+ORD-00195,2025-06-14,2025-06-17,2025-06-18,NorthStar Shipping,South,7,406,401,On Time,5.36,True,Healthcare
+ORD-00196,2025-10-02,2025-10-03,2025-10-06,PrimeDock LLC,South,6,279,273,On Time,3.89,True,Food & Beverage
+ORD-00197,2025-07-18,2025-07-22,2025-07-23,Carrier C Express,Central,8,500,483,On Time,5.76,True,Apparel
+ORD-00198,2025-12-10,2025-12-15,2025-12-15,BlueLine Logistics,West,6,188,188,On Time,2.54,True,Food & Beverage
+ORD-00199,2025-02-22,2025-02-23,2025-03-01,NorthStar Shipping,West,6,158,152,On Time,5.1,True,Apparel
+ORD-00200,2025-06-09,2025-06-09,2025-06-15,BlueLine Logistics,South,5,366,358,On Time,4.93,True,Healthcare
+ORD-00201,2025-08-08,2025-08-11,2025-08-11,PrimeDock LLC,South,4,61,47,Partial,2.36,True,Electronics
+ORD-00202,2025-10-01,2025-10-05,2025-10-08,BlueLine Logistics,West,8,343,339,On Time,3.27,True,Food & Beverage
+ORD-00203,2025-09-30,2025-10-05,2025-10-03,PrimeDock LLC,South,1,223,217,Late,4.07,False,Apparel
+ORD-00204,2025-01-27,2025-01-31,2025-02-02,NorthStar Shipping,South,5,14,11,Partial,3.0,True,Electronics
+ORD-00205,2025-12-10,2025-12-12,2025-12-16,PrimeDock LLC,Central,8,445,436,On Time,3.92,True,Apparel
+ORD-00206,2025-02-06,2025-02-11,2025-02-12,Carrier C Express,South,1,414,404,On Time,1.63,True,Industrial
+ORD-00207,2025-03-28,2025-03-29,2025-04-03,NorthStar Shipping,Central,6,215,167,Partial,4.99,False,Electronics
+ORD-00208,2025-07-30,2025-08-01,2025-08-03,FastFreight Co,East,7,238,234,On Time,5.05,True,Apparel
+ORD-00209,2025-10-01,2025-10-04,2025-10-06,Carrier C Express,South,1,248,223,Partial,3.36,True,Electronics
+ORD-00210,2025-12-29,2025-12-30,2026-01-03,FastFreight Co,East,6,123,121,On Time,3.29,True,Healthcare
+ORD-00211,2025-06-20,2025-06-21,2025-06-25,NorthStar Shipping,Central,8,420,420,On Time,5.66,True,Healthcare
+ORD-00212,2025-09-20,2025-09-20,2025-09-23,PrimeDock LLC,West,6,479,397,Partial,4.56,True,Electronics
+ORD-00213,2025-12-07,2025-12-08,2025-12-14,PrimeDock LLC,South,3,447,436,On Time,5.12,True,Industrial
+ORD-00214,2025-10-16,2025-10-19,2025-10-19,PrimeDock LLC,West,1,77,75,On Time,4.16,True,Food & Beverage
+ORD-00215,2025-08-22,2025-08-22,2025-08-27,FastFreight Co,West,5,391,344,Partial,0.74,True,Electronics
+ORD-00216,2025-05-03,2025-05-05,2025-05-10,FastFreight Co,North,8,156,123,Partial,0.5,True,Electronics
+ORD-00217,2025-12-21,2025-12-26,2025-12-27,Carrier C Express,West,8,202,199,On Time,4.2,True,Food & Beverage
+ORD-00218,2025-02-28,2025-03-01,2025-03-05,FastFreight Co,South,7,75,74,On Time,6.53,True,Healthcare
+ORD-00219,2025-10-10,2025-10-11,2025-10-16,PrimeDock LLC,West,7,136,135,On Time,3.92,True,Apparel
+ORD-00220,2025-12-24,2025-12-24,2025-12-27,FastFreight Co,West,1,115,110,On Time,3.12,True,Apparel
+ORD-00221,2025-09-28,2025-09-28,2025-10-01,BlueLine Logistics,North,7,129,128,On Time,6.34,True,Food & Beverage
+ORD-00222,2025-12-08,2025-12-17,2025-12-15,Carrier C Express,Central,6,164,157,Late,3.08,True,Apparel
+ORD-00223,2025-04-18,2025-04-29,2025-04-25,BlueLine Logistics,West,8,186,146,Partial,4.14,True,Electronics
+ORD-00224,2025-05-14,2025-05-15,2025-05-20,BlueLine Logistics,East,7,396,389,On Time,4.71,True,Apparel
+ORD-00225,2025-04-23,2025-04-26,2025-04-27,NorthStar Shipping,North,7,295,290,On Time,4.49,True,Food & Beverage
+ORD-00226,2025-03-21,2025-03-25,2025-03-24,NorthStar Shipping,East,2,380,372,Late,4.54,True,Healthcare
+ORD-00227,2025-09-20,2025-09-26,2025-09-23,FastFreight Co,South,4,116,113,Late,3.91,True,Food & Beverage
+ORD-00228,2025-12-07,2025-12-08,2025-12-11,FastFreight Co,West,4,370,360,On Time,2.09,True,Healthcare
+ORD-00229,2025-10-13,2025-10-16,2025-10-19,PrimeDock LLC,East,5,194,187,On Time,1.75,True,Industrial
+ORD-00230,2025-11-24,2025-11-30,2025-11-30,Carrier C Express,South,6,221,213,On Time,1.52,True,Industrial
+ORD-00231,2025-02-09,2025-02-12,2025-02-16,PrimeDock LLC,Central,7,88,87,On Time,6.46,True,Industrial
+ORD-00232,2025-11-16,2025-11-21,2025-11-23,Carrier C Express,East,8,245,240,On Time,3.5,True,Food & Beverage
+ORD-00233,2025-10-16,2025-10-21,2025-10-20,PrimeDock LLC,North,1,493,411,Partial,2.89,True,Electronics
+ORD-00234,2025-06-27,2025-06-27,2025-07-01,FastFreight Co,South,1,268,264,On Time,4.26,True,Apparel
+ORD-00235,2025-09-20,2025-09-20,2025-09-26,NorthStar Shipping,North,1,292,284,On Time,2.39,True,Healthcare
+ORD-00236,2025-04-10,2025-04-11,2025-04-13,PrimeDock LLC,West,3,480,397,Partial,0.5,True,Electronics
+ORD-00237,2025-08-09,2025-08-10,2025-08-14,Carrier C Express,West,2,217,207,On Time,5.11,False,Industrial
+ORD-00238,2025-03-22,2025-03-22,2025-03-25,FastFreight Co,North,7,203,203,On Time,5.95,True,Food & Beverage
+ORD-00239,2025-10-03,2025-10-04,2025-10-09,NorthStar Shipping,East,2,480,473,On Time,3.64,True,Healthcare
+ORD-00240,2025-09-19,2025-09-24,2025-09-25,Carrier C Express,North,2,470,470,On Time,4.77,True,Industrial
+ORD-00241,2025-12-11,2025-12-12,2025-12-14,BlueLine Logistics,Central,3,485,479,On Time,1.86,True,Food & Beverage
+ORD-00242,2025-08-28,2025-09-04,2025-09-03,PrimeDock LLC,East,7,414,399,Late,6.77,True,Apparel
+ORD-00243,2025-12-02,2025-12-05,2025-12-05,NorthStar Shipping,South,2,319,307,On Time,1.21,True,Industrial
+ORD-00244,2025-05-21,2025-05-30,2025-05-26,NorthStar Shipping,West,4,293,282,Late,1.69,True,Industrial
+ORD-00245,2025-08-13,2025-08-16,2025-08-16,PrimeDock LLC,East,4,52,47,Partial,4.43,True,Electronics
+ORD-00246,2025-09-24,2025-10-04,2025-09-30,Carrier C Express,East,2,12,10,Partial,5.27,True,Electronics
+ORD-00247,2025-04-05,2025-04-05,2025-04-08,BlueLine Logistics,West,8,294,288,On Time,1.99,True,Healthcare
+ORD-00248,2025-05-03,2025-05-04,2025-05-10,PrimeDock LLC,East,7,159,143,Partial,7.37,True,Electronics
+ORD-00249,2025-08-08,2025-08-12,2025-08-15,PrimeDock LLC,South,7,81,78,On Time,6.06,True,Apparel
+ORD-00250,2025-01-14,2025-01-15,2025-01-19,NorthStar Shipping,East,8,194,156,Partial,1.26,True,Electronics
+ORD-00251,2025-07-20,2025-07-27,2025-07-24,NorthStar Shipping,North,3,13,12,Partial,5.87,True,Industrial
+ORD-00252,2025-05-28,2025-06-01,2025-06-02,NorthStar Shipping,East,7,79,76,On Time,7.41,True,Healthcare
+ORD-00253,2025-03-11,2025-03-13,2025-03-15,NorthStar Shipping,East,5,304,298,On Time,2.52,True,Food & Beverage
+ORD-00254,2025-11-13,2025-11-17,2025-11-18,FastFreight Co,Central,4,289,281,On Time,1.99,True,Healthcare
+ORD-00255,2025-10-31,2025-11-02,2025-11-04,NorthStar Shipping,East,2,354,350,On Time,2.04,True,Food & Beverage
+ORD-00256,2025-09-23,2025-09-27,2025-09-29,NorthStar Shipping,North,8,255,250,On Time,3.13,True,Healthcare
+ORD-00257,2025-12-23,2025-12-23,2025-12-29,PrimeDock LLC,North,6,314,306,On Time,1.93,True,Healthcare
+ORD-00258,2025-04-22,2025-04-25,2025-04-27,BlueLine Logistics,Central,1,340,331,On Time,4.26,True,Healthcare
+ORD-00259,2025-05-26,2025-05-30,2025-06-01,FastFreight Co,North,2,123,119,On Time,1.83,True,Industrial
+ORD-00260,2025-09-08,2025-09-10,2025-09-14,Carrier C Express,West,8,363,356,On Time,4.25,False,Healthcare
+ORD-00261,2025-07-10,2025-07-16,2025-07-16,FastFreight Co,North,3,169,161,On Time,3.96,True,Industrial
+ORD-00262,2025-07-16,2025-07-16,2025-07-19,NorthStar Shipping,West,6,163,132,Partial,4.0,True,Electronics
+ORD-00263,2025-05-04,2025-05-07,2025-05-08,BlueLine Logistics,Central,3,91,88,On Time,0.67,True,Healthcare
+ORD-00264,2025-03-13,2025-03-14,2025-03-17,BlueLine Logistics,West,7,387,299,Partial,6.49,True,Electronics
+ORD-00265,2025-06-01,2025-06-05,2025-06-05,BlueLine Logistics,East,2,62,60,On Time,1.93,True,Healthcare
+ORD-00266,2025-05-15,2025-05-15,2025-05-18,Carrier C Express,West,6,208,205,On Time,0.87,True,Healthcare
+ORD-00267,2025-11-20,2025-11-22,2025-11-24,Carrier C Express,Central,2,170,166,On Time,1.5,True,Apparel
+ORD-00268,2025-05-05,2025-05-12,2025-05-12,NorthStar Shipping,West,3,206,200,On Time,3.27,True,Healthcare
+ORD-00269,2025-09-21,2025-09-24,2025-09-25,PrimeDock LLC,South,8,81,77,On Time,2.66,True,Industrial
+ORD-00270,2025-11-01,2025-11-04,2025-11-07,BlueLine Logistics,South,7,268,265,On Time,5.36,True,Healthcare
+ORD-00271,2025-06-27,2025-06-28,2025-07-03,NorthStar Shipping,South,2,25,24,On Time,1.62,True,Healthcare
+ORD-00272,2025-04-18,2025-04-18,2025-04-23,BlueLine Logistics,West,8,271,267,On Time,5.22,True,Healthcare
+ORD-00273,2025-08-12,2025-08-15,2025-08-19,FastFreight Co,West,4,62,59,On Time,2.08,True,Food & Beverage
+ORD-00274,2025-12-15,2025-12-22,2025-12-20,Carrier C Express,North,8,407,351,Partial,2.92,True,Electronics
+ORD-00275,2025-08-12,2025-08-12,2025-08-19,NorthStar Shipping,South,3,426,419,On Time,2.35,True,Apparel
+ORD-00276,2025-07-20,2025-07-21,2025-07-27,BlueLine Logistics,East,5,303,294,On Time,2.98,True,Industrial
+ORD-00277,2025-10-14,2025-10-15,2025-10-17,Carrier C Express,South,3,84,83,On Time,3.56,True,Apparel
+ORD-00278,2025-09-16,2025-09-16,2025-09-20,PrimeDock LLC,East,7,241,239,On Time,5.66,True,Food & Beverage
+ORD-00279,2025-10-23,2025-10-29,2025-10-28,NorthStar Shipping,West,6,11,10,Partial,2.59,True,Healthcare
+ORD-00280,2025-06-22,2025-06-25,2025-06-27,FastFreight Co,Central,7,229,225,On Time,5.64,True,Apparel
+ORD-00281,2025-11-11,2025-11-11,2025-11-18,PrimeDock LLC,South,8,467,454,On Time,6.11,True,Industrial
+ORD-00282,2025-09-27,2025-09-30,2025-10-03,FastFreight Co,North,3,243,242,On Time,2.74,True,Food & Beverage
+ORD-00283,2025-09-05,2025-09-10,2025-09-10,BlueLine Logistics,East,2,138,135,On Time,2.63,True,Industrial
+ORD-00284,2025-03-13,2025-03-13,2025-03-18,BlueLine Logistics,West,2,10,7,Partial,1.79,True,Electronics
+ORD-00285,2025-03-22,2025-03-23,2025-03-28,FastFreight Co,North,6,450,344,Partial,2.71,True,Electronics
+ORD-00286,2025-03-03,2025-03-04,2025-03-06,FastFreight Co,East,6,80,77,On Time,5.55,True,Industrial
+ORD-00287,2025-09-03,2025-09-05,2025-09-10,PrimeDock LLC,North,3,189,187,On Time,2.89,True,Food & Beverage
+ORD-00288,2025-08-15,2025-08-17,2025-08-19,FastFreight Co,North,3,311,271,Partial,0.5,False,Electronics
+ORD-00289,2025-05-05,2025-05-09,2025-05-09,Carrier C Express,North,4,317,311,On Time,4.28,True,Healthcare
+ORD-00290,2025-12-01,2025-12-02,2025-12-06,BlueLine Logistics,Central,4,161,157,On Time,4.8,True,Food & Beverage
+ORD-00291,2025-02-16,2025-02-22,2025-02-23,FastFreight Co,Central,1,488,475,On Time,2.62,True,Industrial
+ORD-00292,2025-08-12,2025-08-16,2025-08-19,BlueLine Logistics,West,2,310,268,Partial,6.38,True,Electronics
+ORD-00293,2025-12-31,2026-01-05,2026-01-06,PrimeDock LLC,East,7,369,365,On Time,6.85,True,Food & Beverage
+ORD-00294,2025-08-09,2025-08-09,2025-08-12,Carrier C Express,North,4,284,277,On Time,2.01,True,Apparel
+ORD-00295,2025-06-28,2025-07-02,2025-07-02,FastFreight Co,South,2,69,68,On Time,2.0,True,Food & Beverage
+ORD-00296,2025-09-22,2025-09-24,2025-09-26,FastFreight Co,North,3,93,78,Partial,2.53,True,Electronics
+ORD-00297,2025-10-24,2025-10-30,2025-10-29,BlueLine Logistics,East,3,385,375,Late,3.67,True,Industrial
+ORD-00298,2025-06-17,2025-06-17,2025-06-20,Carrier C Express,Central,2,243,243,On Time,2.49,True,Food & Beverage
+ORD-00299,2025-08-12,2025-08-12,2025-08-16,Carrier C Express,North,2,389,380,On Time,1.83,True,Apparel
+ORD-00300,2025-01-02,2025-01-09,2025-01-08,Carrier C Express,West,3,486,474,Late,3.73,True,Apparel
+ORD-00301,2025-12-24,2025-12-26,2025-12-30,BlueLine Logistics,East,4,478,476,On Time,1.91,True,Food & Beverage
+ORD-00302,2025-08-04,2025-08-12,2025-08-11,FastFreight Co,South,4,33,32,Late,5.1,True,Healthcare
+ORD-00303,2025-11-25,2025-11-29,2025-11-30,Carrier C Express,North,8,198,169,Partial,5.83,True,Electronics
+ORD-00304,2025-10-08,2025-10-16,2025-10-14,Carrier C Express,Central,8,385,374,Late,1.46,True,Apparel
+ORD-00305,2025-12-01,2025-12-04,2025-12-05,PrimeDock LLC,East,1,10,9,Partial,5.29,True,Industrial
+ORD-00306,2025-10-04,2025-10-10,2025-10-08,PrimeDock LLC,South,7,40,39,Late,6.3,True,Food & Beverage
+ORD-00307,2025-02-08,2025-02-10,2025-02-15,NorthStar Shipping,East,8,307,261,Partial,1.62,True,Electronics
+ORD-00308,2025-06-19,2025-06-24,2025-06-26,FastFreight Co,West,3,159,159,On Time,3.38,True,Apparel
+ORD-00309,2025-06-27,2025-07-04,2025-07-02,Carrier C Express,West,5,48,47,Late,4.22,True,Apparel
+ORD-00310,2025-08-05,2025-08-07,2025-08-08,BlueLine Logistics,West,8,218,212,On Time,3.51,True,Industrial
+ORD-00311,2025-03-10,2025-03-16,2025-03-16,Carrier C Express,North,2,423,411,On Time,3.86,True,Apparel
+ORD-00312,2025-08-07,2025-08-12,2025-08-12,BlueLine Logistics,North,4,212,209,On Time,5.08,True,Industrial
+ORD-00313,2025-11-06,2025-11-07,2025-11-09,NorthStar Shipping,West,4,246,222,Partial,2.48,True,Electronics
+ORD-00314,2025-01-25,2025-01-25,2025-01-29,BlueLine Logistics,South,7,361,346,On Time,6.17,True,Industrial
+ORD-00315,2025-04-27,2025-04-29,2025-04-30,FastFreight Co,North,4,424,419,On Time,4.73,True,Food & Beverage
+ORD-00316,2025-12-02,2025-12-05,2025-12-06,PrimeDock LLC,West,7,25,24,On Time,9.15,True,Food & Beverage
+ORD-00317,2025-03-06,2025-03-07,2025-03-11,Carrier C Express,West,3,324,270,Partial,2.6,True,Electronics
+ORD-00318,2025-07-29,2025-08-01,2025-08-05,NorthStar Shipping,North,2,206,197,On Time,0.88,True,Industrial
+ORD-00319,2025-10-08,2025-10-13,2025-10-15,FastFreight Co,West,6,288,287,On Time,3.3,True,Food & Beverage
+ORD-00320,2025-07-13,2025-07-15,2025-07-18,BlueLine Logistics,North,6,122,117,On Time,1.39,True,Healthcare
+ORD-00321,2025-12-17,2025-12-19,2025-12-22,PrimeDock LLC,South,3,136,112,Partial,5.54,True,Electronics
+ORD-00322,2025-10-24,2025-10-29,2025-10-27,BlueLine Logistics,Central,7,488,472,Late,3.69,True,Industrial
+ORD-00323,2025-08-26,2025-08-27,2025-08-31,PrimeDock LLC,North,6,298,291,On Time,2.82,True,Healthcare
+ORD-00324,2025-11-16,2025-11-19,2025-11-23,Carrier C Express,South,8,56,40,Partial,3.12,True,Electronics
+ORD-00325,2025-07-11,2025-07-21,2025-07-18,BlueLine Logistics,South,6,480,469,Late,4.17,True,Apparel
+ORD-00326,2025-02-23,2025-02-26,2025-02-27,FastFreight Co,Central,6,201,183,Partial,4.78,True,Electronics
+ORD-00327,2025-05-11,2025-05-15,2025-05-15,BlueLine Logistics,West,8,99,95,On Time,1.65,True,Industrial
+ORD-00328,2025-12-26,2025-12-28,2025-12-31,BlueLine Logistics,Central,3,167,167,On Time,3.28,True,Food & Beverage
+ORD-00329,2025-10-31,2025-11-03,2025-11-07,NorthStar Shipping,Central,1,318,311,On Time,3.17,True,Apparel
+ORD-00330,2025-02-16,2025-02-16,2025-02-20,Carrier C Express,North,4,173,168,On Time,3.0,True,Industrial
+ORD-00331,2025-09-24,2025-09-26,2025-09-29,NorthStar Shipping,North,5,137,133,On Time,2.43,True,Apparel
+ORD-00332,2025-02-01,2025-02-04,2025-02-04,NorthStar Shipping,West,7,462,452,On Time,5.42,True,Apparel
+ORD-00333,2025-05-27,2025-06-03,2025-06-02,PrimeDock LLC,South,3,47,46,Late,3.35,True,Food & Beverage
+ORD-00334,2025-05-31,2025-05-31,2025-06-03,FastFreight Co,East,3,92,90,On Time,5.31,True,Food & Beverage
+ORD-00335,2025-12-29,2025-12-29,2026-01-04,FastFreight Co,West,3,465,443,On Time,4.73,True,Healthcare
+ORD-00336,2025-03-07,2025-03-07,2025-03-13,PrimeDock LLC,Central,5,162,159,On Time,0.5,True,Industrial
+ORD-00337,2025-08-16,2025-08-20,2025-08-20,FastFreight Co,East,1,54,53,On Time,2.68,True,Food & Beverage
+ORD-00338,2025-02-07,2025-02-10,2025-02-11,Carrier C Express,North,8,167,130,Partial,2.11,True,Electronics
+ORD-00339,2025-09-03,2025-09-03,2025-09-10,NorthStar Shipping,South,6,199,194,On Time,5.65,True,Food & Beverage
+ORD-00340,2025-06-08,2025-06-12,2025-06-13,PrimeDock LLC,North,3,53,46,Partial,4.98,True,Electronics
+ORD-00341,2025-10-08,2025-10-19,2025-10-15,FastFreight Co,West,7,361,356,Late,4.37,True,Healthcare
+ORD-00342,2025-04-10,2025-04-11,2025-04-13,NorthStar Shipping,North,3,496,406,Partial,3.89,False,Electronics
+ORD-00343,2025-03-07,2025-03-08,2025-03-11,BlueLine Logistics,North,7,359,284,Partial,7.68,True,Electronics
+ORD-00344,2025-04-30,2025-05-07,2025-05-03,FastFreight Co,West,7,176,172,Late,5.73,False,Healthcare
+ORD-00345,2025-01-23,2025-01-24,2025-01-30,PrimeDock LLC,Central,7,222,192,Partial,7.2,False,Electronics
+ORD-00346,2025-08-04,2025-08-08,2025-08-09,PrimeDock LLC,East,7,206,199,On Time,8.49,True,Industrial
+ORD-00347,2025-01-09,2025-01-18,2025-01-15,BlueLine Logistics,Central,7,212,168,Partial,7.51,True,Electronics
+ORD-00348,2025-01-16,2025-01-19,2025-01-21,Carrier C Express,North,6,169,164,On Time,2.77,True,Industrial
+ORD-00349,2025-09-28,2025-10-02,2025-10-02,BlueLine Logistics,East,8,147,143,On Time,1.45,True,Industrial
+ORD-00350,2025-03-07,2025-03-07,2025-03-13,NorthStar Shipping,Central,6,273,239,Partial,2.94,True,Electronics
+ORD-00351,2025-07-05,2025-07-13,2025-07-12,PrimeDock LLC,North,3,458,446,Late,4.67,True,Apparel
+ORD-00352,2025-06-30,2025-06-30,2025-07-05,BlueLine Logistics,East,6,268,263,On Time,1.23,True,Food & Beverage
+ORD-00353,2025-04-16,2025-04-18,2025-04-23,NorthStar Shipping,South,8,292,281,On Time,4.05,True,Healthcare
+ORD-00354,2025-04-27,2025-05-02,2025-04-30,Carrier C Express,North,7,93,73,Partial,9.56,True,Electronics
+ORD-00355,2025-09-22,2025-09-28,2025-09-26,Carrier C Express,West,1,252,190,Partial,5.58,True,Electronics
+ORD-00356,2025-01-09,2025-01-13,2025-01-16,Carrier C Express,East,7,446,442,On Time,6.23,True,Food & Beverage
+ORD-00357,2025-04-17,2025-04-27,2025-04-24,NorthStar Shipping,Central,2,271,221,Partial,3.76,True,Electronics
+ORD-00358,2025-08-10,2025-08-12,2025-08-15,FastFreight Co,West,2,151,146,On Time,4.74,True,Industrial
+ORD-00359,2025-10-29,2025-11-07,2025-11-03,BlueLine Logistics,South,4,422,356,Partial,3.41,True,Electronics
+ORD-00360,2025-09-24,2025-09-24,2025-09-27,NorthStar Shipping,East,5,217,214,On Time,3.12,True,Food & Beverage
+ORD-00361,2025-12-27,2025-12-28,2025-12-31,Carrier C Express,South,8,269,261,On Time,0.81,True,Industrial
+ORD-00362,2025-11-06,2025-11-07,2025-11-11,FastFreight Co,West,3,381,364,On Time,4.24,True,Industrial
+ORD-00363,2025-12-21,2025-12-23,2025-12-24,BlueLine Logistics,East,4,225,218,On Time,2.94,True,Industrial
+ORD-00364,2025-08-15,2025-08-15,2025-08-18,NorthStar Shipping,North,2,465,460,On Time,3.69,True,Food & Beverage
+ORD-00365,2025-05-10,2025-05-14,2025-05-16,FastFreight Co,South,3,185,180,On Time,2.11,True,Apparel
+ORD-00366,2025-12-05,2025-12-13,2025-12-10,BlueLine Logistics,North,8,333,323,Late,1.83,True,Industrial
+ORD-00367,2025-01-09,2025-01-09,2025-01-13,BlueLine Logistics,Central,3,412,409,On Time,0.82,True,Food & Beverage
+ORD-00368,2025-06-14,2025-06-19,2025-06-20,NorthStar Shipping,West,7,29,25,Partial,7.25,True,Electronics
+ORD-00369,2025-01-11,2025-01-16,2025-01-18,BlueLine Logistics,North,1,125,122,On Time,4.58,True,Apparel
+ORD-00370,2025-02-17,2025-02-28,2025-02-24,Carrier C Express,South,2,162,146,Partial,4.62,True,Electronics
+ORD-00371,2025-08-11,2025-08-17,2025-08-17,BlueLine Logistics,East,8,394,374,Partial,1.41,True,Industrial
+ORD-00372,2025-03-24,2025-03-24,2025-03-28,BlueLine Logistics,North,3,197,160,Partial,3.24,True,Electronics
+ORD-00373,2025-09-25,2025-10-03,2025-10-02,PrimeDock LLC,North,1,344,296,Partial,2.18,True,Electronics
+ORD-00374,2025-06-13,2025-06-13,2025-06-16,PrimeDock LLC,East,8,115,112,On Time,2.14,True,Apparel
+ORD-00375,2025-09-22,2025-09-30,2025-09-29,Carrier C Express,Central,3,435,427,Late,1.23,True,Food & Beverage
+ORD-00376,2025-10-16,2025-10-19,2025-10-20,PrimeDock LLC,South,5,113,109,On Time,1.31,True,Healthcare
+ORD-00377,2025-01-16,2025-01-16,2025-01-20,NorthStar Shipping,East,4,16,12,Partial,4.68,True,Electronics
+ORD-00378,2025-09-05,2025-09-07,2025-09-08,PrimeDock LLC,North,2,339,325,On Time,6.89,True,Industrial
+ORD-00379,2025-01-27,2025-01-27,2025-01-31,FastFreight Co,East,6,228,222,On Time,3.46,True,Industrial
+ORD-00380,2025-11-01,2025-11-01,2025-11-05,BlueLine Logistics,East,6,499,489,On Time,4.18,True,Food & Beverage
+ORD-00381,2025-05-04,2025-05-14,2025-05-10,NorthStar Shipping,West,5,363,357,Late,3.37,True,Food & Beverage
+ORD-00382,2025-10-04,2025-10-08,2025-10-08,FastFreight Co,South,2,476,476,On Time,3.07,True,Food & Beverage
+ORD-00383,2025-03-13,2025-03-16,2025-03-18,PrimeDock LLC,North,3,481,481,On Time,2.22,True,Food & Beverage
+ORD-00384,2025-01-21,2025-01-26,2025-01-26,FastFreight Co,Central,4,275,266,On Time,5.68,True,Industrial
+ORD-00385,2025-06-24,2025-06-29,2025-06-28,NorthStar Shipping,East,7,439,427,Late,9.66,True,Apparel
+ORD-00386,2025-12-17,2025-12-19,2025-12-23,NorthStar Shipping,South,2,174,173,On Time,2.41,True,Food & Beverage
+ORD-00387,2025-03-21,2025-03-24,2025-03-27,NorthStar Shipping,South,2,237,236,On Time,4.56,True,Food & Beverage
+ORD-00388,2025-07-11,2025-07-11,2025-07-14,NorthStar Shipping,North,2,221,220,On Time,1.0,True,Food & Beverage
+ORD-00389,2025-10-31,2025-10-31,2025-11-07,Carrier C Express,Central,4,496,487,On Time,2.85,True,Food & Beverage
+ORD-00390,2025-11-11,2025-11-12,2025-11-18,PrimeDock LLC,Central,8,376,364,On Time,4.07,True,Industrial
+ORD-00391,2025-03-11,2025-03-20,2025-03-16,Carrier C Express,Central,6,33,27,Partial,1.33,True,Electronics
+ORD-00392,2025-10-24,2025-11-03,2025-10-30,FastFreight Co,East,4,71,69,Late,4.05,True,Apparel
+ORD-00393,2025-11-07,2025-11-10,2025-11-12,FastFreight Co,West,1,73,71,On Time,4.71,True,Healthcare
+ORD-00394,2025-08-17,2025-08-21,2025-08-21,NorthStar Shipping,North,1,488,482,On Time,3.84,True,Healthcare
+ORD-00395,2025-07-30,2025-08-03,2025-08-03,PrimeDock LLC,South,3,208,174,Partial,0.87,True,Electronics
+ORD-00396,2025-07-13,2025-07-23,2025-07-19,PrimeDock LLC,South,5,185,183,Late,3.49,True,Food & Beverage
+ORD-00397,2025-02-20,2025-02-23,2025-02-27,Carrier C Express,Central,6,333,327,On Time,1.41,True,Healthcare
+ORD-00398,2025-04-12,2025-04-15,2025-04-16,BlueLine Logistics,Central,6,399,317,Partial,4.67,True,Electronics
+ORD-00399,2025-12-23,2025-12-26,2025-12-29,PrimeDock LLC,East,7,277,232,Partial,7.63,True,Electronics
+ORD-00400,2025-09-07,2025-09-09,2025-09-12,BlueLine Logistics,East,5,439,430,On Time,3.24,True,Apparel
+ORD-00401,2025-07-12,2025-07-18,2025-07-18,FastFreight Co,Central,4,209,206,On Time,2.48,True,Healthcare
+ORD-00402,2025-09-23,2025-09-25,2025-09-26,NorthStar Shipping,West,7,292,283,On Time,5.57,True,Industrial
+ORD-00403,2025-11-28,2025-12-03,2025-12-04,BlueLine Logistics,East,4,160,156,On Time,2.77,True,Apparel
+ORD-00404,2025-12-24,2025-12-26,2025-12-31,FastFreight Co,West,1,152,150,On Time,2.53,True,Food & Beverage
+ORD-00405,2025-11-01,2025-11-01,2025-11-06,NorthStar Shipping,South,1,485,481,On Time,1.95,True,Apparel
+ORD-00406,2025-09-27,2025-10-01,2025-10-02,NorthStar Shipping,Central,6,411,342,Partial,2.58,True,Electronics
+ORD-00407,2025-03-03,2025-03-06,2025-03-10,BlueLine Logistics,West,7,188,168,Partial,6.75,True,Electronics
+ORD-00408,2025-05-10,2025-05-10,2025-05-14,PrimeDock LLC,Central,8,431,426,On Time,1.12,True,Healthcare
+ORD-00409,2025-05-08,2025-05-16,2025-05-15,PrimeDock LLC,South,1,205,199,Late,4.45,True,Industrial
+ORD-00410,2025-07-10,2025-07-11,2025-07-13,PrimeDock LLC,East,8,32,31,On Time,4.69,True,Food & Beverage
+ORD-00411,2025-02-04,2025-02-05,2025-02-08,PrimeDock LLC,Central,1,117,95,Partial,5.17,True,Electronics
+ORD-00412,2025-06-04,2025-06-06,2025-06-08,PrimeDock LLC,West,2,22,22,On Time,2.69,True,Apparel
+ORD-00413,2025-01-06,2025-01-11,2025-01-11,PrimeDock LLC,North,4,218,210,On Time,5.23,True,Industrial
+ORD-00414,2025-05-13,2025-05-13,2025-05-16,PrimeDock LLC,North,2,33,32,On Time,2.47,True,Healthcare
+ORD-00415,2025-07-10,2025-07-15,2025-07-15,PrimeDock LLC,North,5,205,202,On Time,2.81,True,Food & Beverage
+ORD-00416,2025-03-08,2025-03-10,2025-03-12,NorthStar Shipping,Central,5,162,156,On Time,1.91,True,Apparel
+ORD-00417,2025-01-28,2025-01-29,2025-02-04,BlueLine Logistics,North,1,303,242,Partial,2.13,True,Electronics
+ORD-00418,2025-10-29,2025-10-31,2025-11-03,BlueLine Logistics,West,3,104,101,On Time,3.53,True,Apparel
+ORD-00419,2025-03-26,2025-03-27,2025-04-02,FastFreight Co,Central,8,47,46,On Time,1.8,True,Healthcare
+ORD-00420,2025-03-19,2025-03-19,2025-03-25,Carrier C Express,East,3,61,60,On Time,2.9,True,Apparel
+ORD-00421,2025-05-15,2025-05-17,2025-05-20,PrimeDock LLC,East,3,300,293,On Time,4.14,True,Healthcare
+ORD-00422,2025-03-11,2025-03-13,2025-03-15,BlueLine Logistics,West,5,78,74,Partial,3.74,True,Industrial
+ORD-00423,2025-06-12,2025-06-14,2025-06-17,NorthStar Shipping,Central,2,340,333,On Time,3.89,True,Apparel
+ORD-00424,2025-02-18,2025-02-18,2025-02-22,Carrier C Express,North,2,444,378,Partial,6.64,True,Electronics
+ORD-00425,2025-08-25,2025-09-05,2025-09-01,BlueLine Logistics,North,5,467,454,Late,2.46,True,Healthcare
+ORD-00426,2025-02-13,2025-02-16,2025-02-17,PrimeDock LLC,East,3,266,261,On Time,2.42,True,Food & Beverage
+ORD-00427,2025-01-08,2025-01-10,2025-01-15,BlueLine Logistics,Central,3,91,89,On Time,4.86,True,Food & Beverage
+ORD-00428,2025-07-12,2025-07-12,2025-07-15,BlueLine Logistics,West,4,145,130,Partial,2.4,True,Electronics
+ORD-00429,2025-07-26,2025-08-03,2025-07-31,NorthStar Shipping,West,8,30,24,Partial,3.86,True,Electronics
+ORD-00430,2025-12-21,2025-12-25,2025-12-26,Carrier C Express,Central,3,344,338,On Time,4.09,True,Food & Beverage
+ORD-00431,2025-11-17,2025-11-26,2025-11-22,NorthStar Shipping,South,7,428,416,Late,3.67,True,Industrial
+ORD-00432,2025-11-01,2025-11-05,2025-11-08,BlueLine Logistics,West,3,49,48,On Time,5.71,True,Apparel
+ORD-00433,2025-03-12,2025-03-19,2025-03-19,FastFreight Co,South,7,378,364,On Time,5.7,True,Industrial
+ORD-00434,2025-08-21,2025-08-22,2025-08-27,FastFreight Co,South,1,303,297,On Time,3.67,True,Apparel
+ORD-00435,2025-01-19,2025-01-24,2025-01-23,FastFreight Co,South,5,274,270,Late,6.01,True,Apparel
+ORD-00436,2025-10-27,2025-11-03,2025-11-01,FastFreight Co,South,8,251,245,Late,2.08,True,Healthcare
+ORD-00437,2025-06-05,2025-06-12,2025-06-12,BlueLine Logistics,Central,5,380,367,On Time,2.18,True,Apparel
+ORD-00438,2025-01-13,2025-01-23,2025-01-19,BlueLine Logistics,North,1,277,271,Late,5.71,True,Apparel
+ORD-00439,2025-08-06,2025-08-06,2025-08-12,PrimeDock LLC,Central,1,267,260,On Time,3.51,True,Healthcare
+ORD-00440,2025-02-20,2025-02-26,2025-02-27,FastFreight Co,West,7,457,443,On Time,8.54,True,Industrial
+ORD-00441,2025-11-26,2025-12-02,2025-12-02,Carrier C Express,Central,2,78,78,On Time,2.46,True,Food & Beverage
+ORD-00442,2025-11-10,2025-11-10,2025-11-17,PrimeDock LLC,West,5,12,11,Partial,4.66,True,Apparel
+ORD-00443,2025-02-01,2025-02-06,2025-02-07,BlueLine Logistics,East,7,64,62,On Time,9.72,True,Industrial
+ORD-00444,2025-04-18,2025-04-22,2025-04-24,PrimeDock LLC,East,5,396,394,On Time,2.7,True,Food & Beverage
+ORD-00445,2025-07-12,2025-07-18,2025-07-19,PrimeDock LLC,West,5,305,297,On Time,4.75,True,Industrial
+ORD-00446,2025-11-22,2025-11-24,2025-11-25,BlueLine Logistics,West,3,119,103,Partial,3.91,True,Electronics
+ORD-00447,2025-08-22,2025-08-25,2025-08-25,BlueLine Logistics,West,1,431,380,Partial,4.84,True,Electronics
+ORD-00448,2025-04-12,2025-04-14,2025-04-15,PrimeDock LLC,North,7,324,324,On Time,7.57,True,Food & Beverage
+ORD-00449,2025-08-31,2025-09-04,2025-09-04,NorthStar Shipping,West,1,445,435,On Time,3.41,True,Apparel
+ORD-00450,2025-01-20,2025-01-20,2025-01-27,PrimeDock LLC,South,3,194,172,Partial,2.06,False,Electronics
+ORD-00451,2025-02-09,2025-02-14,2025-02-15,Carrier C Express,West,7,112,110,On Time,5.69,True,Healthcare
+ORD-00452,2025-12-18,2025-12-22,2025-12-23,PrimeDock LLC,Central,6,427,414,On Time,4.99,True,Industrial
+ORD-00453,2025-06-13,2025-06-14,2025-06-20,FastFreight Co,East,3,269,266,On Time,3.27,True,Food & Beverage
+ORD-00454,2025-05-04,2025-05-07,2025-05-11,Carrier C Express,Central,5,203,198,On Time,4.24,True,Food & Beverage
+ORD-00455,2025-12-15,2025-12-20,2025-12-21,PrimeDock LLC,North,8,142,122,Partial,6.23,True,Electronics
+ORD-00456,2025-03-23,2025-03-25,2025-03-27,Carrier C Express,West,6,284,277,On Time,3.51,True,Healthcare
+ORD-00457,2025-02-22,2025-02-26,2025-02-27,FastFreight Co,Central,3,170,168,On Time,5.41,True,Food & Beverage
+ORD-00458,2025-12-22,2025-12-23,2025-12-26,NorthStar Shipping,South,4,456,446,On Time,3.59,True,Apparel
+ORD-00459,2025-04-20,2025-04-29,2025-04-25,BlueLine Logistics,North,2,356,307,Partial,3.46,True,Electronics
+ORD-00460,2025-10-18,2025-10-24,2025-10-21,NorthStar Shipping,East,6,469,462,Late,3.47,True,Food & Beverage
+ORD-00461,2025-12-30,2026-01-05,2026-01-06,Carrier C Express,West,4,75,74,On Time,1.76,True,Healthcare
+ORD-00462,2025-07-17,2025-07-19,2025-07-22,NorthStar Shipping,South,8,367,310,Partial,2.22,True,Electronics
+ORD-00463,2025-01-07,2025-01-15,2025-01-13,PrimeDock LLC,North,6,323,317,Late,1.07,True,Industrial
+ORD-00464,2025-04-16,2025-04-21,2025-04-23,Carrier C Express,East,3,227,223,On Time,3.73,True,Food & Beverage
+ORD-00465,2025-06-15,2025-06-16,2025-06-19,PrimeDock LLC,South,4,379,342,Partial,3.11,True,Electronics
+ORD-00466,2025-11-07,2025-11-11,2025-11-11,BlueLine Logistics,West,1,225,219,On Time,5.83,True,Apparel
+ORD-00467,2025-05-16,2025-05-16,2025-05-21,Carrier C Express,Central,1,60,58,On Time,0.5,True,Food & Beverage
+ORD-00468,2025-04-27,2025-04-29,2025-04-30,NorthStar Shipping,East,5,194,189,On Time,2.5,True,Industrial
+ORD-00469,2025-06-12,2025-06-19,2025-06-19,BlueLine Logistics,Central,3,191,183,On Time,4.19,True,Industrial
+ORD-00470,2025-06-03,2025-06-09,2025-06-09,PrimeDock LLC,East,8,454,446,On Time,2.41,True,Apparel
+ORD-00471,2025-06-20,2025-06-25,2025-06-27,NorthStar Shipping,North,2,185,178,On Time,4.42,True,Apparel
+ORD-00472,2025-10-20,2025-10-30,2025-10-26,Carrier C Express,West,6,276,272,Late,3.06,True,Healthcare
+ORD-00473,2025-11-05,2025-11-05,2025-11-09,Carrier C Express,North,4,213,212,On Time,1.7,True,Apparel
+ORD-00474,2025-07-02,2025-07-02,2025-07-05,NorthStar Shipping,Central,2,144,112,Partial,2.23,True,Electronics
+ORD-00475,2025-11-10,2025-11-11,2025-11-14,BlueLine Logistics,East,8,77,75,On Time,3.54,True,Apparel
+ORD-00476,2025-09-28,2025-10-03,2025-10-03,NorthStar Shipping,West,5,237,231,On Time,3.69,True,Healthcare
+ORD-00477,2025-08-15,2025-08-16,2025-08-22,NorthStar Shipping,Central,5,256,245,On Time,5.22,True,Industrial
+ORD-00478,2025-05-09,2025-05-10,2025-05-13,Carrier C Express,North,1,427,418,On Time,4.76,True,Healthcare
+ORD-00479,2025-07-01,2025-07-02,2025-07-07,NorthStar Shipping,East,1,418,415,On Time,3.84,True,Food & Beverage
+ORD-00480,2025-08-07,2025-08-12,2025-08-13,PrimeDock LLC,West,7,93,91,On Time,7.21,True,Apparel
+ORD-00481,2025-05-09,2025-05-11,2025-05-12,NorthStar Shipping,South,5,342,333,On Time,5.06,True,Industrial
+ORD-00482,2025-11-06,2025-11-10,2025-11-10,Carrier C Express,North,8,241,236,On Time,4.19,True,Healthcare
+ORD-00483,2025-05-05,2025-05-08,2025-05-08,PrimeDock LLC,North,3,154,128,Partial,5.22,True,Electronics
+ORD-00484,2025-04-05,2025-04-08,2025-04-08,NorthStar Shipping,South,6,169,166,On Time,5.72,False,Food & Beverage
+ORD-00485,2025-06-26,2025-06-26,2025-06-29,Carrier C Express,North,3,146,122,Partial,1.2,True,Electronics
+ORD-00486,2025-03-29,2025-04-01,2025-04-03,NorthStar Shipping,North,2,207,203,On Time,2.25,True,Apparel
+ORD-00487,2025-12-07,2025-12-09,2025-12-13,FastFreight Co,Central,4,209,208,On Time,2.29,True,Food & Beverage
+ORD-00488,2025-03-24,2025-03-25,2025-03-27,PrimeDock LLC,Central,2,256,247,On Time,0.55,True,Industrial
+ORD-00489,2025-01-22,2025-01-24,2025-01-26,FastFreight Co,South,7,17,16,Partial,2.04,True,Industrial
+ORD-00490,2025-06-08,2025-06-08,2025-06-11,FastFreight Co,Central,8,89,85,On Time,4.26,True,Healthcare
+ORD-00491,2025-07-22,2025-07-23,2025-07-29,Carrier C Express,North,1,340,332,On Time,3.8,True,Industrial
+ORD-00492,2025-04-18,2025-04-20,2025-04-23,NorthStar Shipping,South,1,193,189,On Time,3.13,True,Food & Beverage
+ORD-00493,2025-07-15,2025-07-20,2025-07-22,Carrier C Express,Central,8,300,293,On Time,1.58,True,Apparel
+ORD-00494,2025-07-28,2025-08-01,2025-08-04,PrimeDock LLC,South,2,89,88,On Time,4.43,True,Healthcare
+ORD-00495,2025-06-25,2025-06-28,2025-07-02,NorthStar Shipping,South,1,448,438,On Time,3.24,True,Healthcare
+ORD-00496,2025-01-31,2025-02-05,2025-02-07,NorthStar Shipping,South,8,88,86,On Time,0.5,True,Healthcare
+ORD-00497,2025-05-04,2025-05-05,2025-05-11,FastFreight Co,North,3,457,446,On Time,2.25,True,Apparel
+ORD-00498,2025-02-19,2025-02-24,2025-02-25,NorthStar Shipping,Central,5,197,157,Partial,2.81,True,Electronics
+ORD-00499,2025-12-07,2025-12-10,2025-12-13,FastFreight Co,West,1,295,291,On Time,4.1,True,Industrial
+ORD-00500,2025-10-02,2025-10-05,2025-10-09,Carrier C Express,Central,1,437,357,Partial,4.0,False,Electronics
+ORD-00501,2025-02-24,2025-02-28,2025-02-28,PrimeDock LLC,West,4,279,277,On Time,4.49,True,Apparel
+ORD-00502,2025-03-24,2025-03-25,2025-03-31,NorthStar Shipping,North,6,369,365,On Time,2.29,True,Food & Beverage
+ORD-00503,2025-03-13,2025-03-18,2025-03-20,Carrier C Express,South,8,472,461,On Time,3.75,True,Industrial
+ORD-00504,2025-06-21,2025-06-27,2025-06-27,Carrier C Express,Central,4,289,285,On Time,4.09,True,Healthcare
+ORD-00505,2025-10-12,2025-10-16,2025-10-18,NorthStar Shipping,West,1,155,136,Partial,2.45,True,Electronics
+ORD-00506,2025-11-01,2025-11-09,2025-11-06,BlueLine Logistics,South,6,405,361,Partial,3.48,False,Electronics
+ORD-00507,2025-07-19,2025-07-23,2025-07-26,BlueLine Logistics,North,1,192,192,On Time,2.24,True,Food & Beverage
+ORD-00508,2025-08-08,2025-08-08,2025-08-13,Carrier C Express,North,7,479,477,On Time,6.76,True,Healthcare
+ORD-00509,2025-10-06,2025-10-16,2025-10-12,PrimeDock LLC,North,5,384,312,Partial,2.52,True,Electronics
+ORD-00510,2025-01-25,2025-01-30,2025-01-30,Carrier C Express,West,7,455,376,Partial,7.16,True,Electronics
+ORD-00511,2025-08-01,2025-08-03,2025-08-07,FastFreight Co,East,1,286,278,On Time,2.4,True,Industrial
+ORD-00512,2025-03-02,2025-03-05,2025-03-08,NorthStar Shipping,Central,2,231,226,On Time,6.2,True,Apparel
+ORD-00513,2025-05-16,2025-05-22,2025-05-23,FastFreight Co,Central,7,53,52,On Time,7.19,True,Industrial
+ORD-00514,2025-02-05,2025-02-09,2025-02-11,PrimeDock LLC,South,8,343,339,On Time,3.37,True,Food & Beverage
+ORD-00515,2025-10-08,2025-10-13,2025-10-12,FastFreight Co,East,7,360,351,Late,4.56,True,Industrial
+ORD-00516,2025-06-12,2025-06-14,2025-06-17,BlueLine Logistics,East,6,345,337,On Time,0.86,True,Healthcare
+ORD-00517,2025-05-27,2025-06-04,2025-06-02,PrimeDock LLC,South,8,483,413,Partial,4.11,True,Electronics
+ORD-00518,2025-03-24,2025-03-26,2025-03-27,FastFreight Co,North,4,484,471,On Time,5.4,True,Healthcare
+ORD-00519,2025-09-04,2025-09-05,2025-09-09,NorthStar Shipping,West,1,117,112,On Time,1.15,True,Industrial
+ORD-00520,2025-07-09,2025-07-09,2025-07-16,NorthStar Shipping,Central,3,202,171,Partial,4.67,True,Electronics
+ORD-00521,2025-01-07,2025-01-11,2025-01-14,Carrier C Express,North,8,44,39,Partial,2.56,True,Electronics
+ORD-00522,2025-12-12,2025-12-12,2025-12-15,FastFreight Co,East,7,204,202,On Time,6.33,True,Apparel
+ORD-00523,2025-07-20,2025-07-20,2025-07-27,FastFreight Co,South,4,244,238,On Time,4.44,True,Healthcare
+ORD-00524,2025-12-10,2025-12-12,2025-12-15,NorthStar Shipping,West,3,187,161,Partial,0.99,True,Electronics
+ORD-00525,2025-04-17,2025-04-19,2025-04-22,FastFreight Co,East,7,493,443,Partial,8.88,True,Electronics
+ORD-00526,2025-05-13,2025-05-16,2025-05-17,FastFreight Co,West,4,133,130,On Time,3.75,False,Food & Beverage
+ORD-00527,2025-12-11,2025-12-17,2025-12-17,PrimeDock LLC,South,4,307,302,On Time,3.56,True,Apparel
+ORD-00528,2025-02-23,2025-02-24,2025-03-02,BlueLine Logistics,West,3,479,466,On Time,2.26,True,Healthcare
+ORD-00529,2025-12-04,2025-12-12,2025-12-08,Carrier C Express,South,1,460,446,Late,4.84,True,Industrial
+ORD-00530,2025-10-27,2025-10-31,2025-11-01,BlueLine Logistics,South,2,104,102,On Time,2.68,True,Apparel
+ORD-00531,2025-08-20,2025-08-23,2025-08-24,PrimeDock LLC,South,4,193,168,Partial,0.5,True,Electronics
+ORD-00532,2025-11-16,2025-11-17,2025-11-21,BlueLine Logistics,West,8,80,80,On Time,0.76,True,Food & Beverage
+ORD-00533,2025-10-01,2025-10-04,2025-10-06,NorthStar Shipping,South,4,43,41,On Time,1.63,True,Apparel
+ORD-00534,2025-07-11,2025-07-14,2025-07-17,BlueLine Logistics,West,7,321,253,Partial,8.49,True,Electronics
+ORD-00535,2025-06-24,2025-06-24,2025-07-01,PrimeDock LLC,Central,1,65,63,On Time,3.69,True,Healthcare
+ORD-00536,2025-04-18,2025-04-18,2025-04-24,FastFreight Co,Central,7,401,392,On Time,7.26,True,Healthcare
+ORD-00537,2025-06-29,2025-06-29,2025-07-04,Carrier C Express,West,3,160,158,On Time,1.4,True,Food & Beverage
+ORD-00538,2025-12-15,2025-12-20,2025-12-21,FastFreight Co,Central,2,408,403,On Time,2.51,True,Apparel
+ORD-00539,2025-06-11,2025-06-12,2025-06-17,FastFreight Co,South,8,469,452,On Time,2.6,True,Healthcare
+ORD-00540,2025-02-11,2025-02-15,2025-02-15,FastFreight Co,North,2,334,334,On Time,4.39,True,Food & Beverage
+ORD-00541,2025-10-17,2025-10-22,2025-10-24,BlueLine Logistics,West,7,403,332,Partial,5.77,True,Electronics
+ORD-00542,2025-09-05,2025-09-08,2025-09-09,BlueLine Logistics,South,1,167,164,On Time,6.11,True,Food & Beverage
+ORD-00543,2025-03-29,2025-04-01,2025-04-02,BlueLine Logistics,North,5,244,208,Partial,3.8,True,Electronics
+ORD-00544,2025-01-29,2025-02-02,2025-02-04,BlueLine Logistics,South,8,219,219,On Time,3.53,True,Food & Beverage
+ORD-00545,2025-04-18,2025-04-23,2025-04-23,PrimeDock LLC,Central,4,104,86,Partial,2.93,True,Electronics
+ORD-00546,2025-02-02,2025-02-04,2025-02-09,PrimeDock LLC,East,6,35,29,Partial,3.15,True,Electronics
+ORD-00547,2025-04-22,2025-04-22,2025-04-29,PrimeDock LLC,Central,3,393,391,On Time,3.27,True,Food & Beverage
+ORD-00548,2025-04-12,2025-04-17,2025-04-18,FastFreight Co,West,2,251,245,On Time,3.09,True,Industrial
+ORD-00549,2025-05-14,2025-05-15,2025-05-21,BlueLine Logistics,South,1,302,254,Partial,0.5,True,Electronics
+ORD-00550,2025-09-30,2025-10-04,2025-10-05,NorthStar Shipping,Central,6,279,273,On Time,3.69,True,Industrial
+ORD-00551,2025-02-19,2025-02-24,2025-02-25,PrimeDock LLC,West,8,462,457,On Time,0.5,True,Apparel
+ORD-00552,2025-03-04,2025-03-06,2025-03-07,NorthStar Shipping,North,4,222,222,On Time,3.0,True,Healthcare
+ORD-00553,2025-11-07,2025-11-09,2025-11-10,BlueLine Logistics,East,5,167,147,Partial,1.74,True,Electronics
+ORD-00554,2025-02-11,2025-02-13,2025-02-16,NorthStar Shipping,Central,1,109,107,On Time,1.73,True,Apparel
+ORD-00555,2025-07-16,2025-07-22,2025-07-19,BlueLine Logistics,West,3,466,458,Late,5.88,True,Food & Beverage
+ORD-00556,2025-11-30,2025-12-02,2025-12-03,PrimeDock LLC,East,6,284,277,On Time,3.5,True,Healthcare
+ORD-00557,2025-11-12,2025-11-13,2025-11-15,BlueLine Logistics,East,1,202,197,On Time,3.89,True,Industrial
+ORD-00558,2025-06-20,2025-06-21,2025-06-23,Carrier C Express,East,1,221,214,On Time,3.71,True,Industrial
+ORD-00559,2025-11-10,2025-11-11,2025-11-14,PrimeDock LLC,East,3,201,188,Partial,3.12,False,Electronics
+ORD-00560,2025-06-01,2025-06-07,2025-06-07,PrimeDock LLC,South,4,482,468,On Time,4.67,True,Industrial
+ORD-00561,2025-10-05,2025-10-05,2025-10-08,PrimeDock LLC,South,4,245,216,Partial,4.86,True,Electronics
+ORD-00562,2025-12-22,2025-12-26,2025-12-29,FastFreight Co,East,8,62,53,Partial,1.6,True,Electronics
+ORD-00563,2025-10-21,2025-10-24,2025-10-25,Carrier C Express,South,4,151,148,On Time,1.6,True,Industrial
+ORD-00564,2025-04-06,2025-04-08,2025-04-11,FastFreight Co,North,2,287,282,On Time,2.14,True,Apparel
+ORD-00565,2025-12-26,2025-12-28,2025-12-31,PrimeDock LLC,South,3,169,141,Partial,3.66,True,Electronics
+ORD-00566,2025-01-01,2025-01-02,2025-01-07,FastFreight Co,North,7,54,46,Partial,7.16,True,Electronics
+ORD-00567,2025-11-21,2025-11-27,2025-11-27,PrimeDock LLC,East,5,428,422,On Time,3.83,True,Industrial
+ORD-00568,2025-07-30,2025-08-04,2025-08-05,PrimeDock LLC,South,2,59,58,On Time,4.55,True,Food & Beverage
+ORD-00569,2025-10-16,2025-10-18,2025-10-20,BlueLine Logistics,South,5,210,206,On Time,1.48,True,Industrial
+ORD-00570,2025-11-15,2025-11-21,2025-11-21,FastFreight Co,North,8,189,163,Partial,4.18,True,Electronics
+ORD-00571,2025-10-20,2025-10-21,2025-10-27,BlueLine Logistics,Central,2,428,422,On Time,5.13,True,Food & Beverage
+ORD-00572,2025-09-26,2025-09-27,2025-10-01,PrimeDock LLC,West,7,221,216,On Time,6.63,True,Healthcare
+ORD-00573,2025-12-13,2025-12-14,2025-12-16,Carrier C Express,South,7,300,296,On Time,6.43,True,Food & Beverage
+ORD-00574,2025-09-24,2025-10-01,2025-10-01,NorthStar Shipping,North,8,294,281,On Time,1.18,True,Industrial
+ORD-00575,2025-12-03,2025-12-03,2025-12-10,FastFreight Co,Central,7,263,259,On Time,4.88,True,Industrial
+ORD-00576,2025-11-29,2025-12-06,2025-12-06,FastFreight Co,South,3,282,276,On Time,0.5,True,Food & Beverage
+ORD-00577,2025-09-11,2025-09-15,2025-09-16,PrimeDock LLC,East,7,55,52,Partial,4.02,False,Industrial
+ORD-00578,2025-06-05,2025-06-07,2025-06-10,FastFreight Co,East,1,370,335,Partial,4.61,True,Electronics
+ORD-00579,2025-04-01,2025-04-04,2025-04-05,NorthStar Shipping,Central,7,374,360,On Time,10.45,True,Industrial
+ORD-00580,2025-03-06,2025-03-08,2025-03-12,BlueLine Logistics,South,7,440,431,On Time,5.82,False,Industrial
+ORD-00581,2025-09-05,2025-09-06,2025-09-08,FastFreight Co,North,3,346,333,On Time,6.41,True,Food & Beverage
+ORD-00582,2025-09-14,2025-09-20,2025-09-20,PrimeDock LLC,West,3,270,263,On Time,0.9,True,Food & Beverage
+ORD-00583,2025-05-06,2025-05-09,2025-05-12,PrimeDock LLC,North,8,374,370,On Time,6.62,True,Apparel
+ORD-00584,2025-08-02,2025-08-02,2025-08-05,PrimeDock LLC,West,6,307,274,Partial,3.99,True,Electronics
+ORD-00585,2025-10-28,2025-10-29,2025-11-02,NorthStar Shipping,Central,2,465,458,On Time,4.39,True,Healthcare
+ORD-00586,2025-10-31,2025-11-04,2025-11-03,PrimeDock LLC,Central,5,37,36,Late,3.59,True,Healthcare
+ORD-00587,2025-07-16,2025-07-20,2025-07-23,Carrier C Express,West,6,158,153,On Time,3.11,True,Industrial
+ORD-00588,2025-08-02,2025-08-02,2025-08-08,PrimeDock LLC,South,1,424,408,On Time,2.81,True,Industrial
+ORD-00589,2025-02-17,2025-02-19,2025-02-20,Carrier C Express,East,3,153,147,On Time,3.06,True,Healthcare
+ORD-00590,2025-02-06,2025-02-09,2025-02-13,BlueLine Logistics,West,6,143,138,On Time,1.65,True,Apparel
+ORD-00591,2025-11-28,2025-12-05,2025-12-01,Carrier C Express,North,3,488,479,Late,5.15,True,Healthcare
+ORD-00592,2025-06-13,2025-06-18,2025-06-17,NorthStar Shipping,South,4,385,380,Late,1.0,True,Healthcare
+ORD-00593,2025-10-04,2025-10-05,2025-10-07,BlueLine Logistics,West,7,164,160,On Time,8.09,True,Food & Beverage
+ORD-00594,2025-10-16,2025-10-25,2025-10-21,BlueLine Logistics,Central,7,157,125,Partial,6.0,True,Electronics
+ORD-00595,2025-05-17,2025-05-23,2025-05-20,FastFreight Co,Central,6,322,320,Late,1.84,True,Food & Beverage
+ORD-00596,2025-04-04,2025-04-05,2025-04-09,PrimeDock LLC,West,8,385,377,On Time,1.33,True,Apparel
+ORD-00597,2025-09-06,2025-09-10,2025-09-11,PrimeDock LLC,North,1,16,13,Partial,3.65,True,Electronics
+ORD-00598,2025-06-08,2025-06-12,2025-06-13,Carrier C Express,South,1,327,253,Partial,3.82,True,Electronics
+ORD-00599,2025-11-20,2025-11-21,2025-11-23,FastFreight Co,North,3,346,342,On Time,3.97,True,Food & Beverage
+ORD-00600,2025-09-09,2025-09-14,2025-09-14,NorthStar Shipping,North,8,403,391,On Time,5.11,True,Industrial
+ORD-00601,2025-05-06,2025-05-12,2025-05-09,Carrier C Express,North,7,180,178,Late,5.63,False,Food & Beverage
+ORD-00602,2025-04-15,2025-04-16,2025-04-18,NorthStar Shipping,South,7,340,333,On Time,7.38,True,Apparel
+ORD-00603,2025-06-20,2025-06-22,2025-06-23,NorthStar Shipping,East,2,47,39,Partial,3.26,True,Electronics
+ORD-00604,2025-01-16,2025-01-19,2025-01-20,FastFreight Co,North,7,87,83,On Time,5.21,True,Industrial
+ORD-00605,2025-07-31,2025-08-03,2025-08-06,NorthStar Shipping,West,7,286,224,Partial,9.55,False,Electronics
+ORD-00606,2025-11-16,2025-11-16,2025-11-19,PrimeDock LLC,Central,6,359,343,On Time,2.23,True,Industrial
+ORD-00607,2025-12-03,2025-12-08,2025-12-08,PrimeDock LLC,East,2,399,392,On Time,4.45,True,Food & Beverage
+ORD-00608,2025-08-31,2025-09-03,2025-09-06,BlueLine Logistics,East,7,332,274,Partial,8.65,True,Electronics
+ORD-00609,2025-09-24,2025-09-30,2025-09-28,BlueLine Logistics,North,4,378,307,Partial,3.59,True,Electronics
+ORD-00610,2025-01-18,2025-01-20,2025-01-23,NorthStar Shipping,Central,8,28,22,Partial,6.2,True,Electronics
+ORD-00611,2025-01-04,2025-01-09,2025-01-08,PrimeDock LLC,West,3,129,124,Late,3.63,True,Healthcare
+ORD-00612,2025-07-01,2025-07-01,2025-07-07,PrimeDock LLC,North,4,17,16,Partial,3.78,False,Apparel
+ORD-00613,2025-11-04,2025-11-10,2025-11-10,PrimeDock LLC,South,2,68,56,Partial,3.02,True,Electronics
+ORD-00614,2025-01-07,2025-01-08,2025-01-13,Carrier C Express,West,6,360,303,Partial,2.99,True,Electronics
+ORD-00615,2025-12-07,2025-12-10,2025-12-10,PrimeDock LLC,South,6,71,62,Partial,6.29,True,Electronics
+ORD-00616,2025-05-06,2025-05-11,2025-05-12,BlueLine Logistics,Central,1,61,59,On Time,1.28,True,Apparel
+ORD-00617,2025-10-01,2025-10-06,2025-10-07,FastFreight Co,North,1,484,473,On Time,6.81,True,Apparel
+ORD-00618,2025-04-23,2025-04-24,2025-04-29,BlueLine Logistics,South,3,277,266,On Time,5.49,True,Industrial
+ORD-00619,2025-08-02,2025-08-05,2025-08-09,BlueLine Logistics,West,2,188,185,On Time,2.42,True,Industrial
+ORD-00620,2025-12-04,2025-12-07,2025-12-11,Carrier C Express,Central,4,404,402,On Time,5.48,True,Food & Beverage
+ORD-00621,2025-03-26,2025-03-31,2025-03-30,NorthStar Shipping,West,3,353,344,Late,2.91,True,Apparel
+ORD-00622,2025-04-14,2025-04-18,2025-04-19,Carrier C Express,Central,8,63,51,Partial,1.78,True,Electronics
+ORD-00623,2025-10-16,2025-10-22,2025-10-23,FastFreight Co,North,4,313,307,On Time,1.49,True,Food & Beverage
+ORD-00624,2025-09-11,2025-09-12,2025-09-15,FastFreight Co,East,4,131,110,Partial,2.12,True,Electronics
+ORD-00625,2025-03-16,2025-03-27,2025-03-23,NorthStar Shipping,North,7,120,117,Late,3.6,True,Apparel
+ORD-00626,2025-05-15,2025-05-19,2025-05-19,Carrier C Express,East,4,75,72,On Time,4.37,True,Industrial
+ORD-00627,2025-02-28,2025-03-08,2025-03-06,NorthStar Shipping,West,3,122,115,Partial,3.72,True,Industrial
+ORD-00628,2025-09-20,2025-09-28,2025-09-24,PrimeDock LLC,Central,4,220,195,Partial,1.51,True,Electronics
+ORD-00629,2025-03-16,2025-03-20,2025-03-22,Carrier C Express,North,7,136,135,On Time,7.15,True,Apparel
+ORD-00630,2025-12-31,2026-01-05,2026-01-04,PrimeDock LLC,North,7,30,24,Partial,6.3,True,Electronics
+ORD-00631,2025-06-26,2025-06-29,2025-06-29,NorthStar Shipping,West,4,295,254,Partial,3.31,False,Electronics
+ORD-00632,2025-02-10,2025-02-14,2025-02-14,FastFreight Co,North,8,92,89,On Time,1.91,True,Industrial
+ORD-00633,2025-01-15,2025-01-20,2025-01-21,BlueLine Logistics,West,3,330,320,On Time,1.22,True,Industrial
+ORD-00634,2025-09-13,2025-09-17,2025-09-18,PrimeDock LLC,North,5,395,390,On Time,1.93,True,Food & Beverage
+ORD-00635,2025-10-26,2025-11-01,2025-10-29,PrimeDock LLC,East,1,494,480,Late,4.93,True,Healthcare
+ORD-00636,2025-02-12,2025-02-17,2025-02-18,PrimeDock LLC,North,6,99,97,On Time,4.05,True,Industrial
+ORD-00637,2025-10-07,2025-10-13,2025-10-11,Carrier C Express,South,2,387,378,Late,2.76,True,Food & Beverage
+ORD-00638,2025-10-11,2025-10-13,2025-10-16,Carrier C Express,Central,7,37,36,On Time,6.66,True,Industrial
+ORD-00639,2025-07-27,2025-07-27,2025-07-30,NorthStar Shipping,Central,5,327,327,On Time,3.75,True,Food & Beverage
+ORD-00640,2025-11-03,2025-11-03,2025-11-06,NorthStar Shipping,South,5,65,55,Partial,2.77,True,Electronics
+ORD-00641,2025-07-28,2025-07-29,2025-08-01,PrimeDock LLC,North,5,359,355,On Time,2.99,True,Food & Beverage
+ORD-00642,2025-06-24,2025-06-26,2025-06-27,Carrier C Express,South,2,456,395,Partial,4.54,True,Electronics
+ORD-00643,2025-05-21,2025-05-23,2025-05-26,NorthStar Shipping,Central,8,165,162,On Time,1.34,True,Food & Beverage
+ORD-00644,2025-04-16,2025-04-17,2025-04-21,Carrier C Express,North,3,155,147,Partial,3.91,True,Industrial
+ORD-00645,2025-03-18,2025-03-20,2025-03-23,BlueLine Logistics,South,3,131,126,On Time,0.5,True,Apparel
+ORD-00646,2025-06-12,2025-06-15,2025-06-16,BlueLine Logistics,Central,1,186,181,On Time,6.69,True,Industrial
+ORD-00647,2025-03-10,2025-03-12,2025-03-13,FastFreight Co,West,8,495,485,On Time,4.37,True,Apparel
+ORD-00648,2025-12-18,2025-12-20,2025-12-25,Carrier C Express,East,8,493,478,On Time,3.06,True,Industrial
+ORD-00649,2025-10-30,2025-10-30,2025-11-05,Carrier C Express,North,8,81,71,Partial,2.79,True,Electronics
+ORD-00650,2025-06-27,2025-06-28,2025-07-01,NorthStar Shipping,East,2,38,36,Partial,3.65,True,Industrial
+ORD-00651,2025-03-30,2025-04-04,2025-04-04,BlueLine Logistics,North,2,444,432,On Time,4.59,True,Healthcare
+ORD-00652,2025-12-13,2025-12-16,2025-12-17,NorthStar Shipping,East,1,213,206,On Time,2.14,True,Industrial
+ORD-00653,2025-05-10,2025-05-13,2025-05-15,Carrier C Express,East,8,54,53,On Time,1.94,True,Healthcare
+ORD-00654,2025-06-15,2025-06-15,2025-06-20,BlueLine Logistics,West,7,437,428,On Time,6.38,True,Apparel
+ORD-00655,2025-04-28,2025-05-02,2025-05-05,Carrier C Express,North,7,13,11,Partial,7.25,True,Electronics
+ORD-00656,2025-08-23,2025-08-23,2025-08-30,BlueLine Logistics,South,3,158,156,On Time,4.34,True,Food & Beverage
+ORD-00657,2025-04-19,2025-04-20,2025-04-24,NorthStar Shipping,Central,8,23,22,On Time,3.98,True,Apparel
+ORD-00658,2025-12-27,2026-01-04,2026-01-02,FastFreight Co,East,7,261,255,Late,4.04,True,Apparel
+ORD-00659,2025-10-16,2025-10-23,2025-10-19,PrimeDock LLC,East,8,233,225,Late,2.77,False,Healthcare
+ORD-00660,2025-11-12,2025-11-17,2025-11-19,PrimeDock LLC,North,5,307,298,On Time,2.94,True,Apparel
+ORD-00661,2025-09-12,2025-09-19,2025-09-16,FastFreight Co,East,6,335,331,Late,3.94,True,Food & Beverage
+ORD-00662,2025-04-21,2025-04-23,2025-04-24,PrimeDock LLC,South,3,316,264,Partial,3.88,True,Electronics
+ORD-00663,2025-11-22,2025-11-23,2025-11-27,Carrier C Express,East,2,306,300,On Time,0.5,True,Healthcare
+ORD-00664,2025-07-12,2025-07-13,2025-07-18,NorthStar Shipping,East,3,121,97,Partial,3.0,True,Electronics
+ORD-00665,2025-10-18,2025-10-26,2025-10-25,PrimeDock LLC,Central,2,245,239,Late,4.04,True,Food & Beverage
+ORD-00666,2025-12-16,2025-12-24,2025-12-21,Carrier C Express,East,3,465,465,Late,4.91,True,Food & Beverage
+ORD-00667,2025-04-24,2025-04-25,2025-04-27,BlueLine Logistics,South,3,167,163,On Time,5.29,False,Apparel
+ORD-00668,2025-06-25,2025-06-25,2025-06-28,FastFreight Co,North,8,31,30,On Time,2.73,True,Food & Beverage
+ORD-00669,2025-07-02,2025-07-08,2025-07-08,FastFreight Co,East,1,164,133,Partial,2.78,True,Electronics
+ORD-00670,2025-02-20,2025-02-22,2025-02-24,PrimeDock LLC,South,3,24,23,On Time,3.44,True,Industrial
+ORD-00671,2025-05-06,2025-05-06,2025-05-13,PrimeDock LLC,South,2,429,363,Partial,3.2,True,Electronics
+ORD-00672,2025-10-31,2025-11-04,2025-11-05,BlueLine Logistics,Central,1,483,414,Partial,4.87,True,Electronics
+ORD-00673,2025-07-23,2025-07-29,2025-07-30,BlueLine Logistics,West,2,437,432,On Time,1.12,True,Apparel
+ORD-00674,2025-07-14,2025-07-16,2025-07-17,Carrier C Express,North,8,276,203,Partial,4.51,True,Electronics
+ORD-00675,2025-08-02,2025-08-04,2025-08-05,Carrier C Express,West,2,155,151,On Time,2.89,True,Food & Beverage
+ORD-00676,2025-11-08,2025-11-15,2025-11-15,NorthStar Shipping,East,7,448,433,On Time,3.16,True,Apparel
+ORD-00677,2025-05-01,2025-05-01,2025-05-07,FastFreight Co,West,8,347,341,On Time,4.26,True,Healthcare
+ORD-00678,2025-06-19,2025-06-22,2025-06-22,BlueLine Logistics,North,6,183,178,On Time,0.5,True,Apparel
+ORD-00679,2025-11-24,2025-11-28,2025-11-30,Carrier C Express,Central,5,192,189,On Time,3.75,True,Food & Beverage
+ORD-00680,2025-12-17,2025-12-18,2025-12-22,BlueLine Logistics,West,2,138,107,Partial,3.46,True,Electronics
+ORD-00681,2025-02-04,2025-02-06,2025-02-07,FastFreight Co,West,1,205,200,On Time,4.01,True,Apparel
+ORD-00682,2025-09-04,2025-09-07,2025-09-07,PrimeDock LLC,West,8,160,156,On Time,1.84,True,Apparel
+ORD-00683,2025-07-26,2025-08-06,2025-08-02,PrimeDock LLC,North,1,460,460,Late,2.98,True,Food & Beverage
+ORD-00684,2025-11-15,2025-11-24,2025-11-21,FastFreight Co,North,3,347,339,Late,1.89,True,Healthcare
+ORD-00685,2025-03-14,2025-03-18,2025-03-18,Carrier C Express,West,8,301,247,Partial,1.96,True,Electronics
+ORD-00686,2025-08-16,2025-08-22,2025-08-23,BlueLine Logistics,Central,1,144,142,On Time,5.6,True,Food & Beverage
+ORD-00687,2025-05-10,2025-05-15,2025-05-15,FastFreight Co,North,1,438,423,On Time,0.94,True,Apparel
+ORD-00688,2025-10-21,2025-10-21,2025-10-26,NorthStar Shipping,North,7,192,189,On Time,6.02,True,Industrial
+ORD-00689,2025-04-21,2025-04-21,2025-04-26,PrimeDock LLC,North,2,68,65,On Time,4.66,True,Industrial
+ORD-00690,2025-01-22,2025-01-26,2025-01-28,PrimeDock LLC,Central,7,20,19,On Time,9.69,True,Industrial
+ORD-00691,2025-05-19,2025-05-20,2025-05-25,Carrier C Express,Central,2,61,60,On Time,2.52,True,Food & Beverage
+ORD-00692,2025-07-25,2025-07-30,2025-07-30,BlueLine Logistics,Central,5,233,231,On Time,2.35,True,Industrial
+ORD-00693,2025-10-27,2025-11-07,2025-11-03,BlueLine Logistics,East,5,162,140,Partial,3.62,True,Electronics
+ORD-00694,2025-09-03,2025-09-10,2025-09-10,FastFreight Co,Central,6,44,43,On Time,5.39,True,Industrial
+ORD-00695,2025-05-03,2025-05-06,2025-05-08,PrimeDock LLC,East,7,170,166,On Time,5.04,True,Healthcare
+ORD-00696,2025-07-22,2025-07-29,2025-07-29,BlueLine Logistics,North,3,265,260,On Time,2.25,True,Healthcare
+ORD-00697,2025-09-26,2025-09-28,2025-10-03,NorthStar Shipping,Central,1,112,112,On Time,3.39,True,Healthcare
+ORD-00698,2025-10-25,2025-10-28,2025-10-30,NorthStar Shipping,West,6,334,275,Partial,3.46,True,Electronics
+ORD-00699,2025-04-06,2025-04-06,2025-04-11,PrimeDock LLC,South,7,68,65,On Time,4.65,True,Apparel
+ORD-00700,2025-11-15,2025-11-16,2025-11-21,PrimeDock LLC,West,7,113,100,Partial,5.22,True,Electronics
+ORD-00701,2025-10-09,2025-10-17,2025-10-16,BlueLine Logistics,North,8,38,30,Partial,3.95,True,Electronics
+ORD-00702,2025-04-03,2025-04-08,2025-04-09,Carrier C Express,North,7,130,128,On Time,7.69,True,Apparel
+ORD-00703,2025-02-22,2025-02-27,2025-03-01,PrimeDock LLC,East,8,131,115,Partial,2.14,True,Electronics
+ORD-00704,2025-08-13,2025-08-15,2025-08-17,NorthStar Shipping,South,3,99,77,Partial,5.3,True,Electronics
+ORD-00705,2025-04-19,2025-04-22,2025-04-22,NorthStar Shipping,Central,6,172,142,Partial,2.85,True,Electronics
+ORD-00706,2025-12-29,2026-01-02,2026-01-02,Carrier C Express,West,6,20,19,On Time,3.98,True,Industrial
+ORD-00707,2025-10-26,2025-11-01,2025-10-29,BlueLine Logistics,East,7,337,328,Late,10.3,False,Industrial
+ORD-00708,2025-09-18,2025-09-25,2025-09-22,NorthStar Shipping,West,1,484,476,Late,4.5,True,Food & Beverage
+ORD-00709,2025-12-25,2025-12-28,2025-12-29,Carrier C Express,South,3,333,329,On Time,3.58,True,Food & Beverage
+ORD-00710,2025-04-03,2025-04-10,2025-04-09,NorthStar Shipping,West,6,458,458,Late,3.91,True,Food & Beverage
+ORD-00711,2025-10-17,2025-10-17,2025-10-20,Carrier C Express,West,6,365,363,On Time,4.7,True,Food & Beverage
+ORD-00712,2025-03-15,2025-03-15,2025-03-19,FastFreight Co,West,4,170,164,On Time,2.03,True,Industrial
+ORD-00713,2025-07-25,2025-07-31,2025-07-29,PrimeDock LLC,West,6,254,248,Late,0.5,True,Food & Beverage
+ORD-00714,2025-09-27,2025-09-30,2025-10-02,Carrier C Express,South,2,198,198,On Time,1.66,True,Food & Beverage
+ORD-00715,2025-11-08,2025-11-09,2025-11-11,FastFreight Co,Central,4,246,204,Partial,2.81,True,Electronics
+ORD-00716,2025-08-20,2025-08-20,2025-08-25,BlueLine Logistics,North,6,494,485,On Time,4.34,True,Apparel
+ORD-00717,2025-06-30,2025-07-09,2025-07-06,NorthStar Shipping,North,4,107,105,Late,2.38,True,Apparel
+ORD-00718,2025-07-05,2025-07-08,2025-07-11,BlueLine Logistics,Central,4,382,369,On Time,3.6,True,Industrial
+ORD-00719,2025-10-01,2025-10-06,2025-10-06,Carrier C Express,South,8,199,194,On Time,5.45,True,Apparel
+ORD-00720,2025-01-05,2025-01-05,2025-01-10,NorthStar Shipping,South,7,386,384,On Time,7.72,True,Food & Beverage
+ORD-00721,2025-01-11,2025-01-14,2025-01-15,NorthStar Shipping,East,1,139,120,Partial,4.84,True,Electronics
+ORD-00722,2025-06-12,2025-06-14,2025-06-16,PrimeDock LLC,North,3,96,93,On Time,1.38,True,Industrial
+ORD-00723,2025-02-11,2025-02-13,2025-02-18,NorthStar Shipping,South,5,170,145,Partial,2.29,True,Electronics
+ORD-00724,2025-12-09,2025-12-11,2025-12-14,NorthStar Shipping,East,5,434,423,On Time,4.02,True,Healthcare
+ORD-00725,2025-06-06,2025-06-07,2025-06-11,NorthStar Shipping,South,8,106,94,Partial,3.23,True,Electronics
+ORD-00726,2025-07-06,2025-07-11,2025-07-12,NorthStar Shipping,North,8,236,201,Partial,5.58,True,Electronics
+ORD-00727,2025-06-04,2025-06-05,2025-06-08,FastFreight Co,East,2,454,446,On Time,6.84,True,Apparel
+ORD-00728,2025-11-19,2025-11-25,2025-11-26,BlueLine Logistics,Central,1,402,396,On Time,0.73,True,Healthcare
+ORD-00729,2025-04-16,2025-04-16,2025-04-19,Carrier C Express,North,5,211,183,Partial,3.73,True,Electronics
+ORD-00730,2025-02-03,2025-02-03,2025-02-09,NorthStar Shipping,West,5,346,343,On Time,4.14,True,Healthcare
+ORD-00731,2025-12-11,2025-12-12,2025-12-18,BlueLine Logistics,South,1,175,169,On Time,1.49,True,Industrial
+ORD-00732,2025-08-03,2025-08-04,2025-08-09,Carrier C Express,South,4,55,54,On Time,2.01,True,Food & Beverage
+ORD-00733,2025-10-10,2025-10-12,2025-10-14,FastFreight Co,East,8,386,379,On Time,4.02,True,Food & Beverage
+ORD-00734,2025-08-12,2025-08-19,2025-08-15,Carrier C Express,Central,4,238,238,Late,3.75,True,Food & Beverage
+ORD-00735,2025-08-03,2025-08-03,2025-08-09,Carrier C Express,Central,3,332,324,On Time,3.82,True,Food & Beverage
+ORD-00736,2025-12-22,2025-12-25,2025-12-26,BlueLine Logistics,West,2,249,244,On Time,2.35,True,Industrial
+ORD-00737,2025-12-22,2025-12-22,2025-12-27,BlueLine Logistics,Central,7,301,291,On Time,6.43,True,Industrial
+ORD-00738,2025-07-17,2025-07-19,2025-07-23,NorthStar Shipping,North,8,426,414,On Time,4.11,True,Healthcare
+ORD-00739,2025-10-01,2025-10-03,2025-10-04,NorthStar Shipping,South,3,33,32,On Time,3.79,True,Food & Beverage
+ORD-00740,2025-10-25,2025-10-30,2025-10-31,PrimeDock LLC,East,6,118,114,On Time,2.59,False,Apparel
+ORD-00741,2025-04-22,2025-04-23,2025-04-25,NorthStar Shipping,Central,1,212,184,Partial,2.68,True,Electronics
+ORD-00742,2025-06-13,2025-06-15,2025-06-20,NorthStar Shipping,East,6,421,421,On Time,2.64,True,Food & Beverage
+ORD-00743,2025-03-27,2025-03-28,2025-03-30,BlueLine Logistics,North,4,342,339,On Time,4.51,True,Food & Beverage
+ORD-00744,2025-09-26,2025-09-26,2025-10-03,BlueLine Logistics,North,5,85,82,On Time,0.73,True,Food & Beverage
+ORD-00745,2025-12-24,2025-12-26,2025-12-30,NorthStar Shipping,West,1,309,301,On Time,4.97,True,Food & Beverage
+ORD-00746,2025-11-02,2025-11-06,2025-11-07,FastFreight Co,North,7,444,437,On Time,11.0,True,Food & Beverage
+ORD-00747,2025-08-10,2025-08-13,2025-08-13,NorthStar Shipping,West,8,312,303,On Time,3.46,True,Healthcare
+ORD-00748,2025-01-01,2025-01-04,2025-01-07,PrimeDock LLC,East,2,467,460,On Time,6.01,True,Industrial
+ORD-00749,2025-09-21,2025-09-24,2025-09-26,NorthStar Shipping,West,1,157,157,On Time,4.89,True,Apparel
+ORD-00750,2025-03-08,2025-03-14,2025-03-15,Carrier C Express,Central,8,462,457,On Time,4.03,True,Apparel
+ORD-00751,2025-11-22,2025-11-27,2025-11-27,NorthStar Shipping,South,4,363,354,On Time,2.43,True,Industrial
+ORD-00752,2025-03-06,2025-03-06,2025-03-13,NorthStar Shipping,North,7,165,161,On Time,6.39,False,Food & Beverage
+ORD-00753,2025-05-09,2025-05-13,2025-05-14,BlueLine Logistics,South,1,182,151,Partial,2.57,True,Electronics
+ORD-00754,2025-08-16,2025-08-22,2025-08-21,Carrier C Express,East,1,146,144,Late,4.54,True,Healthcare
+ORD-00755,2025-12-15,2025-12-16,2025-12-21,FastFreight Co,North,2,31,30,On Time,5.27,True,Healthcare
+ORD-00756,2025-11-30,2025-11-30,2025-12-05,BlueLine Logistics,East,8,265,256,On Time,2.93,True,Healthcare
+ORD-00757,2025-05-27,2025-05-28,2025-05-31,FastFreight Co,South,8,403,396,On Time,0.59,True,Food & Beverage
+ORD-00758,2025-07-10,2025-07-15,2025-07-17,BlueLine Logistics,North,5,376,364,On Time,3.03,True,Industrial
+ORD-00759,2025-04-25,2025-05-06,2025-05-02,NorthStar Shipping,South,3,221,221,Late,4.08,False,Food & Beverage
+ORD-00760,2025-07-22,2025-07-22,2025-07-27,FastFreight Co,West,3,377,301,Partial,5.8,True,Electronics
+ORD-00761,2025-05-25,2025-05-31,2025-05-29,NorthStar Shipping,North,7,348,309,Partial,7.45,False,Electronics
+ORD-00762,2025-01-21,2025-01-26,2025-01-28,Carrier C Express,West,7,457,446,On Time,4.67,True,Healthcare
+ORD-00763,2025-01-09,2025-01-16,2025-01-16,PrimeDock LLC,South,7,339,334,On Time,8.36,True,Food & Beverage
+ORD-00764,2025-11-26,2025-12-01,2025-12-02,BlueLine Logistics,East,2,285,260,Partial,5.36,True,Electronics
+ORD-00765,2025-11-17,2025-11-22,2025-11-24,Carrier C Express,South,2,292,284,On Time,1.63,True,Healthcare
+ORD-00766,2025-03-01,2025-03-02,2025-03-08,PrimeDock LLC,East,4,381,370,On Time,0.72,True,Industrial
+ORD-00767,2025-11-09,2025-11-09,2025-11-16,Carrier C Express,North,1,239,203,Partial,2.99,True,Electronics
+ORD-00768,2025-12-26,2025-12-28,2026-01-02,PrimeDock LLC,Central,4,163,157,On Time,0.97,True,Industrial
+ORD-00769,2025-07-08,2025-07-11,2025-07-11,Carrier C Express,Central,4,242,235,On Time,2.45,True,Industrial
+ORD-00770,2025-02-02,2025-02-06,2025-02-08,BlueLine Logistics,West,4,49,47,On Time,0.5,True,Food & Beverage
+ORD-00771,2025-08-25,2025-09-04,2025-08-31,Carrier C Express,Central,8,235,232,Late,5.68,True,Food & Beverage
+ORD-00772,2025-06-06,2025-06-11,2025-06-10,PrimeDock LLC,South,8,76,76,Late,2.56,True,Food & Beverage
+ORD-00773,2025-06-02,2025-06-02,2025-06-06,PrimeDock LLC,East,2,446,434,On Time,3.86,True,Healthcare
+ORD-00774,2025-04-17,2025-04-17,2025-04-21,FastFreight Co,East,5,165,158,On Time,3.62,True,Industrial
+ORD-00775,2025-02-19,2025-02-22,2025-02-25,FastFreight Co,East,5,103,101,On Time,4.92,True,Apparel
+ORD-00776,2025-08-03,2025-08-10,2025-08-06,NorthStar Shipping,West,5,241,235,Late,2.91,True,Healthcare
+ORD-00777,2025-10-20,2025-10-22,2025-10-24,BlueLine Logistics,Central,8,351,344,On Time,2.04,True,Food & Beverage
+ORD-00778,2025-09-20,2025-09-25,2025-09-26,NorthStar Shipping,South,7,286,276,On Time,7.06,True,Industrial
+ORD-00779,2025-10-21,2025-10-21,2025-10-24,BlueLine Logistics,North,5,340,336,On Time,2.08,True,Healthcare
+ORD-00780,2025-08-19,2025-08-23,2025-08-22,PrimeDock LLC,Central,4,267,267,Late,2.82,True,Food & Beverage
+ORD-00781,2025-07-31,2025-08-02,2025-08-03,Carrier C Express,South,4,237,232,On Time,2.15,True,Healthcare
+ORD-00782,2025-01-28,2025-02-03,2025-01-31,Carrier C Express,West,3,22,21,Late,4.44,True,Food & Beverage
+ORD-00783,2025-02-04,2025-02-06,2025-02-11,BlueLine Logistics,East,3,140,138,On Time,2.81,True,Apparel
+ORD-00784,2025-06-06,2025-06-09,2025-06-09,PrimeDock LLC,East,3,375,316,Partial,3.92,True,Electronics
+ORD-00785,2025-02-11,2025-02-15,2025-02-16,NorthStar Shipping,North,1,132,127,On Time,2.46,True,Apparel
+ORD-00786,2025-07-17,2025-07-17,2025-07-23,FastFreight Co,East,1,247,241,On Time,1.44,True,Industrial
+ORD-00787,2025-06-08,2025-06-09,2025-06-11,Carrier C Express,Central,2,400,393,On Time,1.3,True,Apparel
+ORD-00788,2025-06-03,2025-06-09,2025-06-10,BlueLine Logistics,South,6,96,94,On Time,3.15,True,Healthcare
+ORD-00789,2025-08-02,2025-08-05,2025-08-05,NorthStar Shipping,Central,5,10,9,Partial,4.83,True,Apparel
+ORD-00790,2025-04-22,2025-04-26,2025-04-28,Carrier C Express,South,5,92,74,Partial,2.07,True,Electronics
+ORD-00791,2025-02-23,2025-02-25,2025-02-26,BlueLine Logistics,Central,5,117,116,On Time,4.81,True,Food & Beverage
+ORD-00792,2025-12-21,2025-12-25,2025-12-26,NorthStar Shipping,East,4,184,176,On Time,3.29,True,Industrial
+ORD-00793,2025-12-05,2025-12-08,2025-12-08,PrimeDock LLC,West,1,354,303,Partial,4.17,True,Electronics
+ORD-00794,2025-07-26,2025-08-02,2025-07-29,PrimeDock LLC,North,8,190,160,Partial,2.69,True,Electronics
+ORD-00795,2025-05-06,2025-05-06,2025-05-09,FastFreight Co,West,6,237,230,On Time,3.32,True,Apparel
+ORD-00796,2025-09-23,2025-10-01,2025-09-28,BlueLine Logistics,North,5,129,125,Late,0.5,True,Apparel
+ORD-00797,2025-07-23,2025-08-03,2025-07-30,BlueLine Logistics,North,4,66,65,Late,4.47,True,Food & Beverage
+ORD-00798,2025-03-24,2025-03-25,2025-03-31,PrimeDock LLC,Central,3,311,231,Partial,1.79,True,Electronics
+ORD-00799,2025-12-28,2026-01-01,2026-01-01,PrimeDock LLC,East,4,364,314,Partial,6.08,True,Electronics
+ORD-00800,2025-08-15,2025-08-21,2025-08-18,NorthStar Shipping,North,6,442,437,Late,2.18,True,Food & Beverage
+ORD-00801,2025-07-16,2025-07-25,2025-07-21,PrimeDock LLC,North,4,152,126,Partial,5.12,True,Electronics
+ORD-00802,2025-06-11,2025-06-12,2025-06-14,PrimeDock LLC,North,4,500,491,On Time,2.08,True,Food & Beverage
+ORD-00803,2025-05-03,2025-05-05,2025-05-06,FastFreight Co,West,7,313,256,Partial,4.68,True,Electronics
+ORD-00804,2025-04-16,2025-04-16,2025-04-20,Carrier C Express,North,6,416,408,On Time,5.47,True,Healthcare
+ORD-00805,2025-08-25,2025-09-01,2025-08-28,NorthStar Shipping,Central,2,41,34,Partial,2.85,True,Electronics
+ORD-00806,2025-11-03,2025-11-03,2025-11-07,FastFreight Co,West,1,322,311,On Time,1.01,True,Industrial
+ORD-00807,2025-01-02,2025-01-06,2025-01-07,NorthStar Shipping,West,2,395,390,On Time,3.09,True,Healthcare
+ORD-00808,2025-09-15,2025-09-22,2025-09-21,NorthStar Shipping,West,2,343,332,Late,7.67,True,Industrial
+ORD-00809,2025-05-07,2025-05-12,2025-05-10,FastFreight Co,North,2,414,406,Late,2.15,True,Healthcare
+ORD-00810,2025-04-14,2025-04-21,2025-04-20,PrimeDock LLC,West,3,80,78,Late,4.81,True,Apparel
+ORD-00811,2025-08-17,2025-08-19,2025-08-22,Carrier C Express,Central,3,250,245,On Time,1.19,True,Apparel
+ORD-00812,2025-12-17,2025-12-25,2025-12-24,BlueLine Logistics,North,4,429,424,Late,2.26,True,Healthcare
+ORD-00813,2025-03-07,2025-03-10,2025-03-11,FastFreight Co,East,4,365,365,On Time,4.71,True,Food & Beverage
+ORD-00814,2025-05-19,2025-05-26,2025-05-26,Carrier C Express,Central,5,178,175,On Time,4.99,True,Food & Beverage
+ORD-00815,2025-12-16,2025-12-19,2025-12-20,FastFreight Co,South,4,329,325,On Time,4.39,True,Food & Beverage
+ORD-00816,2025-12-11,2025-12-13,2025-12-17,BlueLine Logistics,West,3,195,167,Partial,2.02,True,Electronics
+ORD-00817,2025-02-10,2025-02-12,2025-02-16,BlueLine Logistics,Central,6,25,20,Partial,4.64,True,Electronics
+ORD-00818,2025-11-24,2025-11-26,2025-11-28,Carrier C Express,Central,4,110,107,On Time,2.63,True,Apparel
+ORD-00819,2025-01-22,2025-01-24,2025-01-26,NorthStar Shipping,North,6,166,161,On Time,3.79,True,Apparel
+ORD-00820,2025-09-17,2025-09-26,2025-09-24,NorthStar Shipping,North,2,461,461,Late,1.71,True,Apparel
+ORD-00821,2025-05-12,2025-05-13,2025-05-17,PrimeDock LLC,West,4,400,336,Partial,5.18,True,Electronics
+ORD-00822,2025-04-05,2025-04-09,2025-04-10,BlueLine Logistics,North,5,445,435,On Time,3.83,True,Apparel
+ORD-00823,2025-03-03,2025-03-08,2025-03-09,PrimeDock LLC,North,3,208,201,On Time,3.8,True,Healthcare
+ORD-00824,2025-05-17,2025-05-20,2025-05-23,BlueLine Logistics,East,6,365,357,On Time,4.58,True,Healthcare
+ORD-00825,2025-08-21,2025-09-01,2025-08-28,FastFreight Co,South,4,241,239,Late,6.83,True,Apparel
+ORD-00826,2025-06-13,2025-06-14,2025-06-20,BlueLine Logistics,East,5,53,52,On Time,3.66,True,Healthcare
+ORD-00827,2025-07-08,2025-07-14,2025-07-15,FastFreight Co,West,6,240,238,On Time,2.71,True,Food & Beverage
+ORD-00828,2025-07-09,2025-07-11,2025-07-15,FastFreight Co,South,8,145,142,On Time,2.79,True,Apparel
+ORD-00829,2025-04-17,2025-04-22,2025-04-24,PrimeDock LLC,North,5,60,58,On Time,5.04,True,Apparel
+ORD-00830,2025-03-07,2025-03-08,2025-03-12,Carrier C Express,East,5,371,359,On Time,4.8,False,Apparel
+ORD-00831,2025-10-24,2025-10-30,2025-10-31,Carrier C Express,North,5,431,423,On Time,3.03,True,Industrial
+ORD-00832,2025-11-25,2025-11-26,2025-11-28,NorthStar Shipping,Central,3,126,122,On Time,2.35,True,Food & Beverage
+ORD-00833,2025-07-26,2025-08-06,2025-08-02,NorthStar Shipping,West,6,170,151,Partial,3.17,True,Electronics
+ORD-00834,2025-10-07,2025-10-08,2025-10-13,NorthStar Shipping,Central,1,81,77,On Time,2.49,True,Industrial
+ORD-00835,2025-10-16,2025-10-21,2025-10-21,Carrier C Express,South,7,361,360,On Time,7.38,True,Food & Beverage
+ORD-00836,2025-05-01,2025-05-07,2025-05-08,FastFreight Co,South,3,300,290,On Time,2.69,False,Industrial
+ORD-00837,2025-03-13,2025-03-16,2025-03-16,PrimeDock LLC,West,4,65,64,On Time,1.91,True,Food & Beverage
+ORD-00838,2025-04-06,2025-04-07,2025-04-09,PrimeDock LLC,South,1,260,258,On Time,2.75,True,Healthcare
+ORD-00839,2025-12-10,2025-12-10,2025-12-14,BlueLine Logistics,East,2,39,39,On Time,5.33,True,Food & Beverage
+ORD-00840,2025-11-14,2025-11-14,2025-11-20,BlueLine Logistics,North,3,224,221,On Time,2.6,True,Healthcare
+ORD-00841,2025-12-07,2025-12-09,2025-12-11,BlueLine Logistics,East,7,91,90,On Time,6.36,True,Food & Beverage
+ORD-00842,2025-07-22,2025-07-25,2025-07-28,Carrier C Express,South,1,238,231,On Time,3.65,True,Apparel
+ORD-00843,2025-04-11,2025-04-15,2025-04-18,NorthStar Shipping,West,8,30,29,On Time,4.86,True,Healthcare
+ORD-00844,2025-12-12,2025-12-16,2025-12-17,NorthStar Shipping,Central,3,137,134,On Time,3.48,True,Food & Beverage
+ORD-00845,2025-06-30,2025-07-06,2025-07-04,PrimeDock LLC,North,7,132,112,Partial,5.93,True,Electronics
+ORD-00846,2025-09-10,2025-09-14,2025-09-13,BlueLine Logistics,West,7,72,70,Late,5.55,True,Healthcare
+ORD-00847,2025-07-25,2025-07-28,2025-07-30,NorthStar Shipping,West,3,116,113,On Time,1.32,True,Industrial
+ORD-00848,2025-09-22,2025-09-24,2025-09-28,NorthStar Shipping,East,7,213,209,On Time,9.89,True,Apparel
+ORD-00849,2025-12-11,2025-12-16,2025-12-17,NorthStar Shipping,West,2,290,231,Partial,2.25,False,Electronics
+ORD-00850,2025-02-27,2025-02-27,2025-03-04,BlueLine Logistics,South,1,61,60,On Time,3.45,True,Healthcare
+ORD-00851,2025-06-03,2025-06-03,2025-06-06,Carrier C Express,South,8,101,98,On Time,3.88,True,Industrial
+ORD-00852,2025-07-15,2025-07-15,2025-07-18,PrimeDock LLC,North,7,237,231,On Time,8.4,True,Industrial
+ORD-00853,2025-05-07,2025-05-07,2025-05-11,Carrier C Express,South,4,18,15,Partial,2.86,True,Electronics
+ORD-00854,2025-03-22,2025-03-22,2025-03-25,BlueLine Logistics,North,3,32,31,On Time,5.86,True,Apparel
+ORD-00855,2025-05-21,2025-05-21,2025-05-25,PrimeDock LLC,South,7,71,70,On Time,4.65,True,Food & Beverage
+ORD-00856,2025-03-13,2025-03-15,2025-03-18,FastFreight Co,West,4,122,122,On Time,3.03,True,Food & Beverage
+ORD-00857,2025-05-03,2025-05-07,2025-05-07,NorthStar Shipping,East,8,374,281,Partial,4.39,True,Electronics
+ORD-00858,2025-12-20,2025-12-25,2025-12-25,NorthStar Shipping,South,6,335,326,On Time,3.07,True,Apparel
+ORD-00859,2025-11-16,2025-11-17,2025-11-19,Carrier C Express,North,8,271,269,On Time,3.47,True,Food & Beverage
+ORD-00860,2025-10-01,2025-10-02,2025-10-05,FastFreight Co,Central,2,131,127,On Time,2.59,True,Industrial
+ORD-00861,2025-01-12,2025-01-13,2025-01-18,Carrier C Express,South,3,114,113,On Time,2.84,True,Food & Beverage
+ORD-00862,2025-08-31,2025-09-07,2025-09-06,Carrier C Express,South,5,339,331,Late,4.06,True,Industrial
+ORD-00863,2025-12-21,2025-12-21,2025-12-26,FastFreight Co,South,6,134,128,On Time,4.72,True,Industrial
+ORD-00864,2025-09-08,2025-09-08,2025-09-12,PrimeDock LLC,West,6,236,230,On Time,4.33,True,Apparel
+ORD-00865,2025-01-07,2025-01-08,2025-01-10,BlueLine Logistics,South,3,98,83,Partial,5.77,True,Electronics
+ORD-00866,2025-02-24,2025-02-25,2025-03-02,Carrier C Express,South,4,227,221,On Time,2.71,True,Apparel
+ORD-00867,2025-08-31,2025-09-03,2025-09-04,Carrier C Express,West,2,213,206,On Time,2.78,True,Industrial
+ORD-00868,2025-07-24,2025-08-02,2025-07-30,BlueLine Logistics,West,1,228,227,Late,0.94,True,Food & Beverage
+ORD-00869,2025-02-24,2025-02-28,2025-02-28,Carrier C Express,West,8,242,232,On Time,1.71,True,Industrial
+ORD-00870,2025-01-05,2025-01-14,2025-01-11,BlueLine Logistics,South,4,16,14,Partial,5.59,True,Electronics
+ORD-00871,2025-12-31,2026-01-07,2026-01-06,Carrier C Express,West,8,338,327,Late,2.96,True,Industrial
+ORD-00872,2025-01-30,2025-02-01,2025-02-02,NorthStar Shipping,Central,3,400,392,On Time,4.83,True,Apparel
+ORD-00873,2025-10-12,2025-10-15,2025-10-19,NorthStar Shipping,East,1,484,474,On Time,3.53,True,Food & Beverage
+ORD-00874,2025-01-27,2025-02-03,2025-02-01,FastFreight Co,South,5,243,240,Late,3.9,True,Healthcare
+ORD-00875,2025-08-31,2025-08-31,2025-09-04,FastFreight Co,North,2,213,211,On Time,4.6,True,Food & Beverage
+ORD-00876,2025-03-14,2025-03-17,2025-03-18,NorthStar Shipping,East,5,282,268,On Time,4.15,True,Healthcare
+ORD-00877,2025-10-25,2025-10-28,2025-10-28,FastFreight Co,Central,6,147,143,On Time,0.64,True,Apparel
+ORD-00878,2025-01-06,2025-01-08,2025-01-12,FastFreight Co,North,2,278,276,On Time,5.12,True,Food & Beverage
+ORD-00879,2025-03-12,2025-03-20,2025-03-16,BlueLine Logistics,South,8,267,261,Late,4.53,True,Apparel
+ORD-00880,2025-03-07,2025-03-07,2025-03-10,BlueLine Logistics,South,5,235,235,On Time,5.04,True,Food & Beverage
+ORD-00881,2025-03-10,2025-03-11,2025-03-13,NorthStar Shipping,North,5,185,167,Partial,4.24,True,Electronics
+ORD-00882,2025-09-04,2025-09-08,2025-09-07,FastFreight Co,East,1,414,406,Late,0.96,True,Healthcare
+ORD-00883,2025-10-13,2025-10-19,2025-10-20,PrimeDock LLC,East,8,397,392,On Time,2.02,True,Food & Beverage
+ORD-00884,2025-09-11,2025-09-13,2025-09-16,BlueLine Logistics,East,7,322,322,On Time,6.08,True,Food & Beverage
+ORD-00885,2025-11-01,2025-11-10,2025-11-07,NorthStar Shipping,South,1,72,70,Late,3.97,False,Healthcare
+ORD-00886,2025-10-08,2025-10-08,2025-10-13,NorthStar Shipping,Central,8,221,216,On Time,5.57,False,Healthcare
+ORD-00887,2025-12-27,2025-12-31,2026-01-01,FastFreight Co,East,1,357,344,On Time,3.47,True,Industrial
+ORD-00888,2025-10-26,2025-10-27,2025-10-29,Carrier C Express,West,8,385,311,Partial,1.35,True,Electronics
+ORD-00889,2025-11-29,2025-12-06,2025-12-06,PrimeDock LLC,North,3,417,410,On Time,3.15,True,Food & Beverage
+ORD-00890,2025-06-04,2025-06-09,2025-06-10,PrimeDock LLC,South,4,97,94,On Time,2.23,True,Apparel
+ORD-00891,2025-02-23,2025-02-26,2025-02-26,BlueLine Logistics,East,7,122,116,On Time,6.25,True,Industrial
+ORD-00892,2025-09-22,2025-09-26,2025-09-26,PrimeDock LLC,West,2,456,435,On Time,4.26,True,Industrial
+ORD-00893,2025-08-21,2025-08-23,2025-08-26,NorthStar Shipping,West,7,124,121,On Time,3.78,True,Apparel
+ORD-00894,2025-02-24,2025-03-02,2025-03-03,BlueLine Logistics,North,6,446,435,On Time,2.15,True,Apparel
+ORD-00895,2025-01-02,2025-01-04,2025-01-09,PrimeDock LLC,South,7,173,171,On Time,8.81,True,Food & Beverage
+ORD-00896,2025-08-08,2025-08-10,2025-08-11,NorthStar Shipping,North,8,84,79,Partial,3.36,True,Industrial
+ORD-00897,2025-07-15,2025-07-19,2025-07-19,PrimeDock LLC,East,3,316,263,Partial,4.14,False,Electronics
+ORD-00898,2025-02-28,2025-03-08,2025-03-07,NorthStar Shipping,South,8,370,359,Late,2.15,False,Industrial
+ORD-00899,2025-05-27,2025-05-28,2025-05-31,BlueLine Logistics,North,3,382,376,On Time,2.09,False,Food & Beverage
+ORD-00900,2025-08-11,2025-08-13,2025-08-17,NorthStar Shipping,East,7,46,46,On Time,6.44,True,Food & Beverage
+ORD-00901,2025-12-23,2025-12-23,2025-12-30,NorthStar Shipping,North,3,395,390,On Time,3.12,True,Industrial
+ORD-00902,2025-10-15,2025-10-21,2025-10-19,PrimeDock LLC,South,8,159,156,Late,1.08,True,Food & Beverage
+ORD-00903,2025-10-24,2025-10-31,2025-10-27,Carrier C Express,Central,2,202,194,Late,0.98,True,Apparel
+ORD-00904,2025-03-02,2025-03-08,2025-03-05,Carrier C Express,West,3,70,59,Partial,3.91,True,Electronics
+ORD-00905,2025-12-21,2025-12-26,2025-12-27,BlueLine Logistics,North,2,213,205,On Time,4.45,True,Apparel
+ORD-00906,2025-03-24,2025-03-26,2025-03-30,FastFreight Co,West,7,333,321,On Time,6.66,True,Industrial
+ORD-00907,2025-02-04,2025-02-14,2025-02-10,PrimeDock LLC,South,1,303,301,Late,4.46,True,Healthcare
+ORD-00908,2025-10-26,2025-10-27,2025-11-02,BlueLine Logistics,West,8,162,159,On Time,1.95,True,Food & Beverage
+ORD-00909,2025-10-28,2025-11-08,2025-11-04,BlueLine Logistics,West,1,294,284,Late,2.19,True,Food & Beverage
+ORD-00910,2025-11-18,2025-11-21,2025-11-21,BlueLine Logistics,North,3,365,356,On Time,1.82,True,Healthcare
+ORD-00911,2025-02-05,2025-02-13,2025-02-12,BlueLine Logistics,South,2,141,137,Late,3.31,True,Healthcare
+ORD-00912,2025-02-10,2025-02-14,2025-02-15,PrimeDock LLC,South,7,137,113,Partial,5.23,False,Electronics
+ORD-00913,2025-04-18,2025-04-27,2025-04-24,BlueLine Logistics,Central,8,277,269,Late,3.82,True,Industrial
+ORD-00914,2025-07-23,2025-07-24,2025-07-26,FastFreight Co,South,1,82,79,On Time,5.18,True,Apparel
+ORD-00915,2025-08-07,2025-08-11,2025-08-14,Carrier C Express,East,3,226,221,On Time,3.23,True,Healthcare
+ORD-00916,2025-09-06,2025-09-10,2025-09-12,NorthStar Shipping,North,5,491,489,On Time,3.53,True,Food & Beverage
+ORD-00917,2025-09-09,2025-09-12,2025-09-13,Carrier C Express,Central,3,430,429,On Time,3.6,True,Food & Beverage
+ORD-00918,2025-12-08,2025-12-08,2025-12-11,Carrier C Express,North,2,218,212,On Time,3.71,True,Healthcare
+ORD-00919,2025-05-09,2025-05-15,2025-05-13,BlueLine Logistics,East,1,203,161,Partial,3.35,True,Electronics
+ORD-00920,2025-02-04,2025-02-08,2025-02-08,PrimeDock LLC,East,8,280,234,Partial,2.91,True,Electronics
+ORD-00921,2025-08-20,2025-08-23,2025-08-23,FastFreight Co,South,6,102,100,On Time,0.57,True,Food & Beverage
+ORD-00922,2025-02-01,2025-02-01,2025-02-08,BlueLine Logistics,South,3,300,295,On Time,3.33,True,Food & Beverage
+ORD-00923,2025-09-12,2025-09-20,2025-09-16,PrimeDock LLC,West,8,234,229,Late,1.76,True,Apparel
+ORD-00924,2025-04-14,2025-04-15,2025-04-21,BlueLine Logistics,East,2,218,214,On Time,1.99,True,Industrial
+ORD-00925,2025-01-08,2025-01-11,2025-01-11,BlueLine Logistics,Central,1,390,342,Partial,3.8,True,Electronics
+ORD-00926,2025-01-31,2025-02-05,2025-02-06,PrimeDock LLC,South,8,273,268,On Time,5.69,True,Food & Beverage
+ORD-00927,2025-10-13,2025-10-15,2025-10-16,PrimeDock LLC,South,1,369,360,On Time,4.49,True,Food & Beverage
+ORD-00928,2025-10-31,2025-11-09,2025-11-07,PrimeDock LLC,North,8,355,351,Late,2.26,True,Apparel
+ORD-00929,2025-05-05,2025-05-06,2025-05-12,Carrier C Express,North,7,204,204,On Time,5.95,True,Food & Beverage
+ORD-00930,2025-09-27,2025-09-27,2025-10-04,FastFreight Co,East,5,160,158,On Time,3.56,True,Food & Beverage
+ORD-00931,2025-08-07,2025-08-09,2025-08-12,PrimeDock LLC,North,8,444,434,On Time,4.34,True,Healthcare
+ORD-00932,2025-06-10,2025-06-10,2025-06-15,FastFreight Co,North,6,215,212,On Time,0.75,True,Apparel
+ORD-00933,2025-03-17,2025-03-21,2025-03-24,BlueLine Logistics,West,2,13,13,On Time,0.87,True,Food & Beverage
+ORD-00934,2025-06-10,2025-06-13,2025-06-15,NorthStar Shipping,South,5,234,206,Partial,4.78,True,Electronics
+ORD-00935,2025-05-14,2025-05-17,2025-05-17,Carrier C Express,South,2,155,150,On Time,2.62,True,Apparel
+ORD-00936,2025-05-02,2025-05-05,2025-05-06,BlueLine Logistics,West,5,225,179,Partial,2.9,True,Electronics
+ORD-00937,2025-10-11,2025-10-11,2025-10-17,PrimeDock LLC,West,3,500,413,Partial,4.29,True,Electronics
+ORD-00938,2025-05-01,2025-05-04,2025-05-05,FastFreight Co,East,7,387,384,On Time,8.91,True,Healthcare
+ORD-00939,2025-07-25,2025-07-31,2025-07-31,BlueLine Logistics,Central,3,105,102,On Time,2.91,True,Healthcare
+ORD-00940,2025-04-23,2025-04-27,2025-04-27,NorthStar Shipping,South,8,368,284,Partial,2.07,True,Electronics
+ORD-00941,2025-12-19,2025-12-20,2025-12-23,BlueLine Logistics,North,3,29,28,On Time,5.46,True,Food & Beverage
+ORD-00942,2025-06-20,2025-06-21,2025-06-24,FastFreight Co,North,7,278,271,On Time,5.33,True,Food & Beverage
+ORD-00943,2025-06-02,2025-06-07,2025-06-09,NorthStar Shipping,North,5,147,123,Partial,3.59,True,Electronics
+ORD-00944,2025-04-29,2025-04-30,2025-05-02,BlueLine Logistics,North,1,348,281,Partial,3.79,True,Electronics
+ORD-00945,2025-04-20,2025-04-20,2025-04-23,NorthStar Shipping,South,5,196,193,On Time,3.18,True,Food & Beverage
+ORD-00946,2025-01-18,2025-01-19,2025-01-22,Carrier C Express,East,6,280,275,On Time,3.21,True,Healthcare
+ORD-00947,2025-03-13,2025-03-18,2025-03-16,FastFreight Co,South,2,310,254,Partial,3.05,True,Electronics
+ORD-00948,2025-06-04,2025-06-05,2025-06-07,PrimeDock LLC,Central,6,381,369,On Time,2.68,True,Industrial
+ORD-00949,2025-02-05,2025-02-13,2025-02-09,NorthStar Shipping,Central,5,187,182,Late,5.44,True,Healthcare
+ORD-00950,2025-02-14,2025-02-15,2025-02-17,NorthStar Shipping,West,1,316,311,On Time,2.79,True,Apparel
+ORD-00951,2025-12-02,2025-12-05,2025-12-06,NorthStar Shipping,West,2,234,230,On Time,2.73,True,Apparel
+ORD-00952,2025-06-20,2025-06-25,2025-06-25,BlueLine Logistics,South,1,302,299,On Time,3.72,True,Apparel
+ORD-00953,2025-12-17,2025-12-22,2025-12-23,PrimeDock LLC,Central,5,446,432,On Time,3.83,True,Industrial
+ORD-00954,2025-02-08,2025-02-10,2025-02-11,PrimeDock LLC,South,5,337,261,Partial,1.62,False,Electronics
+ORD-00955,2025-04-26,2025-04-28,2025-04-29,BlueLine Logistics,South,2,342,270,Partial,3.4,True,Electronics
+ORD-00956,2025-12-29,2025-12-29,2026-01-05,Carrier C Express,South,7,160,159,On Time,10.42,True,Healthcare
+ORD-00957,2025-01-12,2025-01-16,2025-01-16,Carrier C Express,South,5,285,246,Partial,3.9,True,Electronics
+ORD-00958,2025-10-13,2025-10-14,2025-10-18,PrimeDock LLC,Central,4,122,118,On Time,2.44,True,Food & Beverage
+ORD-00959,2025-11-25,2025-11-28,2025-12-01,BlueLine Logistics,West,4,198,194,On Time,2.33,True,Food & Beverage
+ORD-00960,2025-03-06,2025-03-08,2025-03-10,BlueLine Logistics,Central,8,341,333,On Time,2.54,True,Apparel
+ORD-00961,2025-03-13,2025-03-19,2025-03-20,BlueLine Logistics,North,3,228,173,Partial,4.25,True,Electronics
+ORD-00962,2025-07-24,2025-07-24,2025-07-27,PrimeDock LLC,North,7,20,19,On Time,6.83,True,Food & Beverage
+ORD-00963,2025-09-02,2025-09-02,2025-09-06,BlueLine Logistics,North,5,490,490,On Time,1.91,True,Apparel
+ORD-00964,2025-01-26,2025-01-29,2025-01-29,PrimeDock LLC,East,2,81,77,On Time,2.8,True,Apparel
+ORD-00965,2025-04-16,2025-04-16,2025-04-20,BlueLine Logistics,North,5,73,72,On Time,5.94,True,Healthcare
+ORD-00966,2025-04-17,2025-04-18,2025-04-23,BlueLine Logistics,North,4,126,99,Partial,3.9,True,Electronics
+ORD-00967,2025-04-30,2025-05-02,2025-05-06,FastFreight Co,West,3,124,101,Partial,3.05,True,Electronics
+ORD-00968,2025-08-04,2025-08-08,2025-08-09,FastFreight Co,North,3,229,229,On Time,1.1,True,Apparel
+ORD-00969,2025-06-29,2025-07-07,2025-07-04,PrimeDock LLC,East,6,148,125,Partial,3.85,False,Electronics
+ORD-00970,2025-11-23,2025-11-26,2025-11-26,FastFreight Co,South,3,85,83,On Time,3.34,True,Industrial
+ORD-00971,2025-02-14,2025-02-16,2025-02-19,BlueLine Logistics,North,6,103,101,On Time,2.65,True,Apparel
+ORD-00972,2025-06-23,2025-06-26,2025-06-29,PrimeDock LLC,East,3,206,202,On Time,2.72,True,Apparel
+ORD-00973,2025-07-18,2025-07-19,2025-07-22,NorthStar Shipping,North,7,305,300,On Time,5.73,True,Healthcare
+ORD-00974,2025-04-01,2025-04-03,2025-04-05,FastFreight Co,East,8,481,473,On Time,3.16,True,Apparel
+ORD-00975,2025-11-25,2025-12-01,2025-11-29,Carrier C Express,West,3,486,481,Late,3.13,True,Healthcare
+ORD-00976,2025-03-24,2025-03-31,2025-03-28,FastFreight Co,South,7,366,281,Partial,8.67,True,Electronics
+ORD-00977,2025-02-19,2025-02-19,2025-02-22,NorthStar Shipping,Central,3,85,68,Partial,2.28,True,Electronics
+ORD-00978,2025-01-27,2025-01-29,2025-02-02,BlueLine Logistics,South,8,393,382,On Time,5.12,True,Apparel
+ORD-00979,2025-10-15,2025-10-16,2025-10-18,Carrier C Express,North,3,461,347,Partial,7.59,True,Electronics
+ORD-00980,2025-01-27,2025-01-28,2025-02-02,NorthStar Shipping,Central,5,266,263,On Time,3.51,True,Healthcare
+ORD-00981,2025-03-03,2025-03-09,2025-03-10,NorthStar Shipping,South,4,326,322,On Time,3.6,True,Food & Beverage
+ORD-00982,2025-10-18,2025-10-24,2025-10-25,FastFreight Co,West,8,344,335,On Time,4.1,True,Industrial
+ORD-00983,2025-11-21,2025-11-27,2025-11-27,BlueLine Logistics,East,2,49,42,Partial,3.33,True,Electronics
+ORD-00984,2025-01-10,2025-01-12,2025-01-14,PrimeDock LLC,North,2,315,308,On Time,2.99,True,Apparel
+ORD-00985,2025-03-30,2025-04-02,2025-04-02,BlueLine Logistics,East,2,299,292,On Time,4.79,True,Healthcare
+ORD-00986,2025-05-31,2025-06-03,2025-06-05,FastFreight Co,East,5,266,264,On Time,0.5,True,Food & Beverage
+ORD-00987,2025-12-23,2025-12-23,2025-12-26,Carrier C Express,West,2,423,417,On Time,3.47,True,Healthcare
+ORD-00988,2025-05-19,2025-05-23,2025-05-22,Carrier C Express,South,3,50,49,Late,2.66,False,Food & Beverage
+ORD-00989,2025-03-07,2025-03-09,2025-03-11,BlueLine Logistics,Central,6,412,412,On Time,4.53,True,Food & Beverage
+ORD-00990,2025-11-14,2025-11-15,2025-11-17,NorthStar Shipping,South,4,320,311,On Time,3.77,True,Healthcare
+ORD-00991,2025-12-04,2025-12-05,2025-12-07,BlueLine Logistics,East,2,58,56,On Time,1.27,True,Food & Beverage
+ORD-00992,2025-03-09,2025-03-16,2025-03-16,Carrier C Express,East,2,101,82,Partial,4.41,True,Electronics
+ORD-00993,2025-07-09,2025-07-19,2025-07-15,BlueLine Logistics,North,8,196,172,Partial,3.92,True,Electronics
+ORD-00994,2025-08-22,2025-08-26,2025-08-26,NorthStar Shipping,East,6,52,50,On Time,3.92,True,Industrial
+ORD-00995,2025-11-22,2025-11-22,2025-11-25,PrimeDock LLC,North,4,14,13,Partial,3.8,True,Healthcare
+ORD-00996,2025-03-13,2025-03-16,2025-03-16,BlueLine Logistics,West,8,188,163,Partial,4.26,True,Electronics
+ORD-00997,2025-03-04,2025-03-08,2025-03-10,NorthStar Shipping,South,7,43,42,On Time,7.67,True,Industrial
+ORD-00998,2025-10-16,2025-10-21,2025-10-19,Carrier C Express,West,1,89,87,Late,4.7,True,Healthcare
+ORD-00999,2025-05-02,2025-05-05,2025-05-09,NorthStar Shipping,North,6,252,249,On Time,1.97,True,Food & Beverage
+ORD-01000,2025-12-22,2025-12-25,2025-12-28,Carrier C Express,East,3,82,68,Partial,2.16,True,Electronics

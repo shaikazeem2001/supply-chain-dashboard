@@ -1,0 +1,31 @@
+carrier,region,dock_bay,late_count,pct_of_total_late
+Carrier C Express,West,3,4,3.03
+FastFreight Co,South,4,3,2.27
+FastFreight Co,South,5,3,2.27
+PrimeDock LLC,South,1,3,2.27
+BlueLine Logistics,North,4,2,1.52
+BlueLine Logistics,North,5,2,1.52
+BlueLine Logistics,South,6,2,1.52
+BlueLine Logistics,West,1,2,1.52
+Carrier C Express,Central,8,2,1.52
+Carrier C Express,South,5,2,1.52
+Carrier C Express,West,5,2,1.52
+Carrier C Express,West,8,2,1.52
+FastFreight Co,East,7,2,1.52
+FastFreight Co,West,7,2,1.52
+NorthStar Shipping,South,4,2,1.52
+NorthStar Shipping,West,2,2,1.52
+NorthStar Shipping,West,5,2,1.52
+PrimeDock LLC,Central,5,2,1.52
+PrimeDock LLC,North,1,2,1.52
+PrimeDock LLC,North,5,2,1.52
+PrimeDock LLC,South,3,2,1.52
+PrimeDock LLC,South,8,2,1.52
+PrimeDock LLC,West,3,2,1.52
+BlueLine Logistics,Central,7,1,0.76
+BlueLine Logistics,Central,8,1,0.76
+BlueLine Logistics,East,3,1,0.76
+BlueLine Logistics,East,4,1,0.76
+BlueLine Logistics,East,7,1,0.76
+BlueLine Logistics,East,8,1,0.76
+BlueLine Logistics,North,1,1,0.76

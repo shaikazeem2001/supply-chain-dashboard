@@ -1,0 +1,5 @@
+quarter,carrier,total_orders,otif_pct,avg_dwell_hrs
+Q1,Carrier C Express,43,0.0,3.62
+Q2,Carrier C Express,48,4.17,3.77
+Q3,Carrier C Express,38,5.26,3.52
+Q4,Carrier C Express,60,1.67,3.66
