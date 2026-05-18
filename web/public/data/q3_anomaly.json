@@ -1,0 +1,30 @@
+[
+  {
+    "quarter":"Q1",
+    "carrier":"Carrier C Express",
+    "total_orders":43,
+    "otif_pct":0.0,
+    "avg_dwell_hrs":3.62
+  },
+  {
+    "quarter":"Q2",
+    "carrier":"Carrier C Express",
+    "total_orders":48,
+    "otif_pct":4.17,
+    "avg_dwell_hrs":3.77
+  },
+  {
+    "quarter":"Q3",
+    "carrier":"Carrier C Express",
+    "total_orders":38,
+    "otif_pct":5.26,
+    "avg_dwell_hrs":3.52
+  },
+  {
+    "quarter":"Q4",
+    "carrier":"Carrier C Express",
+    "total_orders":60,
+    "otif_pct":1.67,
+    "avg_dwell_hrs":3.66
+  }
+]

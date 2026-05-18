@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-navy:      #1B3A5C;
+  --color-teal:      #0D7377;
+  --color-teal-light:#14BDBB;
+  --color-success:   #16A34A;
+  --color-warning:   #D97706;
+  --color-danger:    #DC2626;
+  --color-neutral:   #6B7280;
+  --color-bg-page:   #F4F6F9;
+  --color-bg-card:   #FFFFFF;
+  --color-bg-hover:  #EBF7F8;
+  --color-border:    #D0D7E3;
+  --color-text:      #1A1A2E;
+}
+
+body {
+  background-color: var(--color-bg-page);
+  color: var(--color-text);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar        { width: 6px; height: 6px; }
+::-webkit-scrollbar-track  { background: #f1f1f1; }
+::-webkit-scrollbar-thumb  { background: #D0D7E3; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #9BA5B4; }
+
+/* Recharts custom tooltip */
+.recharts-tooltip-wrapper .custom-tooltip {
+  background: #1A1A2E;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #fff;
+  font-size: 13px;
+  font-family: var(--font-inter);
+}

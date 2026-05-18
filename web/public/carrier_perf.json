@@ -1,0 +1,42 @@
+[
+  {
+    "carrier":"BlueLine Logistics",
+    "total_orders":216,
+    "otif_pct":5.09,
+    "avg_dwell_hrs":3.75,
+    "accuracy_pct":97.22,
+    "rank":1
+  },
+  {
+    "carrier":"FastFreight Co",
+    "total_orders":173,
+    "otif_pct":4.62,
+    "avg_dwell_hrs":3.71,
+    "accuracy_pct":95.95,
+    "rank":2
+  },
+  {
+    "carrier":"NorthStar Shipping",
+    "total_orders":207,
+    "otif_pct":4.35,
+    "avg_dwell_hrs":3.77,
+    "accuracy_pct":93.72,
+    "rank":3
+  },
+  {
+    "carrier":"Carrier C Express",
+    "total_orders":189,
+    "otif_pct":2.65,
+    "avg_dwell_hrs":3.65,
+    "accuracy_pct":95.77,
+    "rank":4
+  },
+  {
+    "carrier":"PrimeDock LLC",
+    "total_orders":215,
+    "otif_pct":2.33,
+    "avg_dwell_hrs":3.8,
+    "accuracy_pct":92.56,
+    "rank":5
+  }
+]

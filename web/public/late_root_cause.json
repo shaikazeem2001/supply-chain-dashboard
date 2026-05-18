@@ -1,0 +1,212 @@
+[
+  {
+    "carrier":"Carrier C Express",
+    "region":"West",
+    "dock_bay":3,
+    "late_count":4,
+    "pct_of_total_late":3.03
+  },
+  {
+    "carrier":"FastFreight Co",
+    "region":"South",
+    "dock_bay":4,
+    "late_count":3,
+    "pct_of_total_late":2.27
+  },
+  {
+    "carrier":"FastFreight Co",
+    "region":"South",
+    "dock_bay":5,
+    "late_count":3,
+    "pct_of_total_late":2.27
+  },
+  {
+    "carrier":"PrimeDock LLC",
+    "region":"South",
+    "dock_bay":1,
+    "late_count":3,
+    "pct_of_total_late":2.27
+  },
+  {
+    "carrier":"BlueLine Logistics",
+    "region":"North",
+    "dock_bay":4,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"BlueLine Logistics",
+    "region":"North",
+    "dock_bay":5,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"BlueLine Logistics",
+    "region":"South",
+    "dock_bay":6,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"BlueLine Logistics",
+    "region":"West",
+    "dock_bay":1,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"Carrier C Express",
+    "region":"Central",
+    "dock_bay":8,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"Carrier C Express",
+    "region":"South",
+    "dock_bay":5,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"Carrier C Express",
+    "region":"West",
+    "dock_bay":5,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"Carrier C Express",
+    "region":"West",
+    "dock_bay":8,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"FastFreight Co",
+    "region":"East",
+    "dock_bay":7,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"FastFreight Co",
+    "region":"West",
+    "dock_bay":7,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"NorthStar Shipping",
+    "region":"South",
+    "dock_bay":4,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"NorthStar Shipping",
+    "region":"West",
+    "dock_bay":2,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"NorthStar Shipping",
+    "region":"West",
+    "dock_bay":5,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"PrimeDock LLC",
+    "region":"Central",
+    "dock_bay":5,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"PrimeDock LLC",
+    "region":"North",
+    "dock_bay":1,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"PrimeDock LLC",
+    "region":"North",
+    "dock_bay":5,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"PrimeDock LLC",
+    "region":"South",
+    "dock_bay":3,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"PrimeDock LLC",
+    "region":"South",
+    "dock_bay":8,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"PrimeDock LLC",
+    "region":"West",
+    "dock_bay":3,
+    "late_count":2,
+    "pct_of_total_late":1.52
+  },
+  {
+    "carrier":"BlueLine Logistics",
+    "region":"Central",
+    "dock_bay":7,
+    "late_count":1,
+    "pct_of_total_late":0.76
+  },
+  {
+    "carrier":"BlueLine Logistics",
+    "region":"Central",
+    "dock_bay":8,
+    "late_count":1,
+    "pct_of_total_late":0.76
+  },
+  {
+    "carrier":"BlueLine Logistics",
+    "region":"East",
+    "dock_bay":3,
+    "late_count":1,
+    "pct_of_total_late":0.76
+  },
+  {
+    "carrier":"BlueLine Logistics",
+    "region":"East",
+    "dock_bay":4,
+    "late_count":1,
+    "pct_of_total_late":0.76
+  },
+  {
+    "carrier":"BlueLine Logistics",
+    "region":"East",
+    "dock_bay":7,
+    "late_count":1,
+    "pct_of_total_late":0.76
+  },
+  {
+    "carrier":"BlueLine Logistics",
+    "region":"East",
+    "dock_bay":8,
+    "late_count":1,
+    "pct_of_total_late":0.76
+  },
+  {
+    "carrier":"BlueLine Logistics",
+    "region":"North",
+    "dock_bay":1,
+    "late_count":1,
+    "pct_of_total_late":0.76
+  }
+]

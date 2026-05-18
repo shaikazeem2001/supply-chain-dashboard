@@ -1,0 +1,32 @@
+[
+  {
+    "sku_category":"Food & Beverage",
+    "units_ordered":55342,
+    "units_shipped":54673,
+    "fill_rate_pct":98.79
+  },
+  {
+    "sku_category":"Healthcare",
+    "units_ordered":45758,
+    "units_shipped":44806,
+    "fill_rate_pct":97.92
+  },
+  {
+    "sku_category":"Apparel",
+    "units_ordered":45736,
+    "units_shipped":44693,
+    "fill_rate_pct":97.72
+  },
+  {
+    "sku_category":"Industrial",
+    "units_ordered":46890,
+    "units_shipped":45459,
+    "fill_rate_pct":96.95
+  },
+  {
+    "sku_category":"Electronics",
+    "units_ordered":53017,
+    "units_shipped":44334,
+    "fill_rate_pct":83.62
+  }
+]

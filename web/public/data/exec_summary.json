@@ -1,0 +1,12 @@
+[
+  {
+    "overall_otif_pct":3.8,
+    "overall_fill_rate_pct":94.82,
+    "overall_accuracy_pct":95.0,
+    "avg_dwell_hrs":3.74,
+    "total_orders":1000,
+    "late_orders":132,
+    "worst_carrier":"PrimeDock LLC",
+    "worst_bay":7
+  }
+]
